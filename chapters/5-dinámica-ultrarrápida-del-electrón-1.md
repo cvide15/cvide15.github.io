@@ -189,11 +189,11 @@ arena.
 <tr class="header">
 <th><p><img src="../media/ch5/image9.png"
 style="width:6.12569in;height:3.53333in" /></p>
-<p>El valor del segundo como unidad de tiempo se derivó primero de
+El valor del segundo como unidad de tiempo se derivó primero de
 referencias astronómicas (una fracción de lo que dura una rotación de la
 Tierra sobre su propio eje) y evolucionó después a definiciones basadas
 en propiedades físicas (la oscilación del campo electromagnético
-asociado a la transición entre niveles electrónicos).</p>
+asociado a la transición entre niveles electrónicos).
 <p><img src="../media/ch5/image10.png"
 style="width:6.12569in;height:3.56111in" /></p></th>
 <th></th>
