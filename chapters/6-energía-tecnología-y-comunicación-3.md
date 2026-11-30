@@ -1,4 +1,4 @@
-**6.3. La cuarteta de la comunicación**
+## 6.3. La cuarteta de la comunicación
 
 Para aprender necesitamos comprender textos que comunican de manera
 accesible el paso de la percepción de los hechos a la organización de la
