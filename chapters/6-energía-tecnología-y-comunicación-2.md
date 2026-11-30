@@ -1,5 +1,4 @@
-**6.2. Transformaciones de energía y funcionamiento de fotoceldas y
-diodos emisores de luz (LED)**
+## 6.2. Transformaciones de energía y funcionamiento de fotoceldas y diodos emisores de luz (LED)
 
 La evolución de la humanidad contiene múltiples ejemplos de ideas y
 desarrollos tecnológicos que han tenido impacto sociopolítico, económico
