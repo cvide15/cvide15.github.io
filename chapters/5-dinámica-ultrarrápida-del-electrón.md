@@ -41,10 +41,9 @@ Todas las imágenes incluidas en este capítulo han sido generadas por el Progra
 style="width:6.1375in;height:3.42569in" />
 
 **OBJETIVOS Y CONTENIDOS DE LAS SECCIONES**
-
 <div style="border: 5px solid #d0d7de; border-radius: 6px; padding: 16px; margin-bottom: 16px;">
 
-**5.1. Movimientos en diferentes escalas de tiempo**
+## 5.1. Movimientos en diferentes escalas de tiempo
 
 Describir la duración en segundos de algunos fenómenos físicos y
 explicar el funcionamiento de algunos relojes.
@@ -64,10 +63,9 @@ explicar el funcionamiento de algunos relojes.
 </div>
 <img src="../media/ch5/image2.png"
 style="width:6.1375in;height:3.42569in" />
-
 <div style="border: 5px solid #d0d7de; border-radius: 6px; padding: 16px; margin-bottom: 16px;">
   
-**5.2. Nacimiento de la Física de attosegundos**
+## 5.2. Nacimiento de la Física de attosegundos
 
 Explicar los experimentos realizadas por quienes obtuvieron el Premio
 Nobel de Física 2023: Anne L'Huillier, Pierre Agostini y Ferenc Krausz.
@@ -82,10 +80,9 @@ Nobel de Física 2023: Anne L'Huillier, Pierre Agostini y Ferenc Krausz.
 
 <img src="../media/ch5/image3.png"
 style="width:6.1375in;height:3.42569in" />
-
 <div style="border: 5px solid #d0d7de; border-radius: 6px; padding: 16px; margin-bottom: 16px;">
   
-**5.3. Aplicaciones de la física de attosegundos**
+## 5.3. Aplicaciones de la física de attosegundos
 
 Describir algunos casos que muestran cómo la física de attosegundos ha
 permitido dominar la dinámica electrónica como agente de control
