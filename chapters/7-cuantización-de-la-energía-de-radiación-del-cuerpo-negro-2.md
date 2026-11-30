@@ -1,4 +1,4 @@
-**7.2. Energía cuantizada de la radiación del cuerpo negro**
+## 7.2. Energía cuantizada de la radiación del cuerpo negro
 
 Se dice que una cantidad física está cuantizada cuando únicamente toma
 valores discretos que corresponden a un número entero de veces cierta
