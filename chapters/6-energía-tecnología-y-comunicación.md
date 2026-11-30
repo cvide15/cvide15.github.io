@@ -113,17 +113,15 @@ fue otorgado a tres investigadores japoneses "por la invención de diodos
 emisores de luz azul eficientes que han hecho posibles fuentes de luz
 blanca brillante ahorradoras de energía".
 
-- Desarrollos conceptuales y aplicaciones tecnológicas de la energía en
-  espacios antropológicos
-
-- Fotoceldas y diodos emisores de luz (LED)
-
-La fotocelda como dispositivo transformador de energía
-
-El diodo emisor de luz como dispositivo ahorrador de energía
-
-- Premio Nobel de Física de 2014 a Isamu Akasaki**,** Hiroshi Amano
-  **y** Shuji Nakamura
+<ul>
+  <li>Desarrollos conceptuales y aplicaciones tecnológicas de la energía en espacios antropológicos</li>
+  <li>Fotoceldas y diodos emisores de luz (LED)</li>
+    <ul style="list-style-type: none; padding-left: 30px;">
+      <li>La fotocelda como dispositivo transformador de energía</li>
+      <li>El diodo emisor de luz como dispositivo ahorrador de energía</li>
+    </ul>
+  <li>Premio Nobel de Física de 2014 a Isamu Akasaki, Hiroshi Amano y Shuji Nakamura</li>
+</ul>
 </div>
 
 <img
