@@ -48,6 +48,9 @@ book:
       chapters:
 
         - chapters/6-energía-tecnología-y-comunicación.md
+        - chapters/6-energía-tecnología-y-comunicación-1.md
+        - chapters/6-energía-tecnología-y-comunicación-2.md      
+        - chapters/6-energía-tecnología-y-comunicación-3.md
         - chapters/7-cuantización-de-la-energía-de-radiación-del-cuerpo-negro.md
 
 
