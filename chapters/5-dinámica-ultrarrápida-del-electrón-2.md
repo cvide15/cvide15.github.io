@@ -113,6 +113,7 @@ Esta sección describe los desarrollos teóricos y experimentales que han hecho 
   </tbody>
 </table>
 
+Las principales etapas de su desarrollo van de 1960 a 2023.
 <img src="../media/ch5/image31.png"
 style="width:6.03889in;height:3.36806in" />
 
