@@ -34,8 +34,7 @@ tiempo real. Es el paso de la evolución de la percepción y el control de
 lo que tardan los procesos en el átomo para llegar a los procesos en los
 electrones.
 
-Todas las imágenes incluidas en este capítulo han sido generadas por el
-Programa NotebookLM basadas en fuentes generadas por el autor.
+Todas las imágenes incluidas en este capítulo han sido generadas por el Programa NotebookLM basadas en fuentes elaboradas por el autor.
 </div>
 
 <img src="../media/ch5/image1.png"
