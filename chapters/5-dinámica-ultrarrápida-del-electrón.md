@@ -92,19 +92,27 @@ permitido dominar la dinámica electrónica como agente de control
 efectivo de transformaciones en las propiedades de la materia para pasar
 de la mera observación teórica a la nueva ingeniería cuántica.
 
-Aplicaciones en Física fundamental
-
 <ul>
-<li>Determinación del tiempo de tunelización</li>
-<li>Sondeo de la correlación y el entrelazamiento de electrones</li>
-<li>Transporte de electrones en sólidos </li>
-<li>Efectos ambientales en la dinámica electrónica</li>
-<li>Electrónica de ondas de luz</li>
-<li>Estados cuánticos en materiales y nanoestructuras</li>
-<li>Migración de cargas en átomos y moléculas</li>
-<li>Control de reacciones químicas</li>
-<li>Identificación de moléculas en muestras biológicas</li>
-<li>Realización de diagnósticos de enfermedades</li>
+  <li>Aplicaciones en Física fundamental</li>
+    <ul style="list-style-type: none; padding-left: 30px;">
+      <li>Determinación del tiempo de tunelización</li>
+    </ul>
+  <li>Aplicaciones en Ciencia de materiales</li>
+    <ul style="list-style-type: none; padding-left: 30px;">
+      <li>Transporte de electrones en sólidos</li>
+    </ul>
+  <li>Aplicaciones en Electrónica</li>
+    <ul style="list-style-type: none; padding-left: 30px;">
+      <li>Electrónica de ondas de luz</li>
+    </ul>
+  <li>Aplicaciones en Química</li>
+    <ul style="list-style-type: none; padding-left: 30px;">
+      <li>Control de reacciones químicas</li>
+    </ul>
+  <li>Aplicaciones en Diagnósticos médicos</li>
+    <ul style="list-style-type: none; padding-left: 30px;">
+      <li>Realización de diagnósticos de enfermedades</li>
+    </ul>
 </ul>
 </div>
 
