@@ -1,4 +1,4 @@
-**7.3. Componentes de la Conferencia Nobel de Max Planck**
+## 7.3. Componentes de la Conferencia Nobel de Max Planck
 
 <img
 src="../media/ch7/image50.png"
