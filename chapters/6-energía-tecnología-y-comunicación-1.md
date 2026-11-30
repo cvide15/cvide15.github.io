@@ -1,4 +1,4 @@
-**6.1. La energía, sus transformaciones y condiciones de conservación**
+## 6.1. La energía, sus transformaciones y condiciones de conservación
 
 Este capítulo trata del tema de la energía desde la perspectiva de un
 ciclo del conocimiento científico que conecta el concepto (qué es la
