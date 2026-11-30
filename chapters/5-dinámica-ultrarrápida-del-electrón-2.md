@@ -1,10 +1,117 @@
 ## 5.2. Nacimiento de la física de attosegundos
 
-Esta sección describe los desarrollos teóricos y experimentales que han
-hecho posible el desarrollo de la física de pulsos ultrarrápidos, lo
-cual ha permitido observar y medir la dinámica de los electrones en la
-escala de los attosegundos (1 as = 10⁻¹⁸ s). Las principales etapas de
-su desarrollo van de 1960 a 2023.
+Esta sección describe los desarrollos teóricos y experimentales que han hecho posible el desarrollo de la física de pulsos ultrarrápidos, lo cual ha permitido observar y medir la dinámica de los electrones en la escala de los attosegundos (1 as = 10⁻¹⁸ s). La siguiente Tabla 5.4 describe las principales etapas de su desarrollo.
+
+<table style="width: 100%; border-collapse: collapse; border: 1px solid black;">
+  <tbody>
+    <tr>
+      <td colspan="3" style="border: 1px solid black; padding: 6px; text-align: center; vertical-align: middle; color: black;">
+        <strong>Tabla 5.4. Evolución histórica de la ciencia de los pulsos ultrarrápidos</strong>
+      </td>
+    </tr>
+    <tr>
+      <td style="width: 15%; border: 1px solid black; padding: 6px; text-align: center; vertical-align: middle;">
+        Año(s)
+      </td>
+      <td style="width: 28%; border: 1px solid black; padding: 6px; text-align: center; vertical-align: middle;">
+        Desarrollo
+      </td>
+      <td style="width: 57%; border: 1px solid black; padding: 6px; text-align: center; vertical-align: middle;">
+        Significado
+      </td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid black; padding: 6px; text-align: center; vertical-align: middle;">
+        1960
+      </td>
+      <td style="border: 1px solid black; padding: 6px; text-align: center; vertical-align: middle;">
+        Nacimiento del laser
+      </td>
+      <td style="border: 1px solid black; padding: 6px; text-align: left; vertical-align: middle;">
+        Posibilidad de explorar interacciones ultrarrápidas entre la radiación y la materia.
+      </td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid black; padding: 6px; text-align: center; vertical-align: middle;">
+        1980
+      </td>
+      <td style="border: 1px solid black; padding: 6px; text-align: center; vertical-align: middle;">
+        Óptica de femtosegundos
+      </td>
+      <td style="border: 1px solid black; padding: 6px; text-align: left; vertical-align: middle;">
+        Desarrollo de pulsos con duración de 10<sup>-15</sup> s para estudiar la dinámica de moléculas y átomos.
+      </td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid black; padding: 6px; text-align: center; vertical-align: middle;">
+        1987
+      </td>
+      <td style="border: 1px solid black; padding: 6px; text-align: center; vertical-align: middle;">
+        Generación de armónicos de orden superior
+      </td>
+      <td style="border: 1px solid black; padding: 6px; text-align: left; vertical-align: middle;">
+        Desarrollo de la técnica HHG (High-Harmonic Generation)<br />
+        Anne L’Huillier descubre que la interacción de un láser intenso con los átomos de un gas noble genera armónicos de orden superior que son múltiplos de la frecuencia original del láser.
+      </td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid black; padding: 6px; text-align: center; vertical-align: middle;">
+        1993
+      </td>
+      <td style="border: 1px solid black; padding: 6px; text-align: center; vertical-align: middle;">
+        Modelo de Lewenstein
+      </td>
+      <td style="border: 1px solid black; padding: 6px; text-align: left; vertical-align: middle;">
+        Explicación de HHG en términos de un modelo de tres etapas: tunelaje electrónico, aceleración y recombinación.
+      </td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid black; padding: 6px; text-align: center; vertical-align: middle;">
+        2001
+      </td>
+      <td style="border: 1px solid black; padding: 6px; text-align: center; vertical-align: middle;">
+        Primera generación de pulsos con duración de attosegundos
+      </td>
+      <td style="border: 1px solid black; padding: 6px; text-align: left; vertical-align: middle;">
+        El grupo de Pierre Agostini produce trenes de pulsos de 250 attosegundos.<br />
+        El grupo de Ferenc Krausz genera el primer pulso aislado de 650 attosegundos.
+      </td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid black; padding: 6px; text-align: center; vertical-align: middle;">
+        2003-2006
+      </td>
+      <td style="border: 1px solid black; padding: 6px; text-align: center; vertical-align: middle;">
+        Mediciones en escala de attosegundos
+      </td>
+      <td style="border: 1px solid black; padding: 6px; text-align: left; vertical-align: middle;">
+        Mediciones en fenómenos de emisión electrónica, atrasos en tunelaje y dinámica de ionización ultrarrápida.
+      </td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid black; padding: 6px; text-align: center; vertical-align: middle;">
+        2010
+      </td>
+      <td style="border: 1px solid black; padding: 6px; text-align: center; vertical-align: middle;">
+        Expansión de la ciencia de attosegundos
+      </td>
+      <td style="border: 1px solid black; padding: 6px; text-align: left; vertical-align: middle;">
+        Estudios de migración de cargas en moléculas, correlación electrónica y procesos ultrarrápidos en sólidos.
+      </td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid black; padding: 6px; text-align: center; vertical-align: middle;">
+        2023
+      </td>
+      <td style="border: 1px solid black; padding: 6px; text-align: center; vertical-align: middle;">
+        Premio Nobel en Física
+      </td>
+      <td style="border: 1px solid black; padding: 6px; text-align: left; vertical-align: middle;">
+        Premio a Anne L´Huillier, Pierre Agostini y Ferenc Krausz “por los métodos experimentales que generaron pulsos de luz de attosegundos para estudiar la dinámica electrónica en la materia”.
+      </td>
+    </tr>
+  </tbody>
+</table>
 
 <img src="../media/ch5/image31.png"
 style="width:6.03889in;height:3.36806in" />
