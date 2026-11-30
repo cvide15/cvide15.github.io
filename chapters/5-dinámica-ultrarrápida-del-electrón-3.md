@@ -111,56 +111,6 @@ siguientes:
 <img src="../media/ch5/image90.png"
 style="width:6.13611in;height:3.19608in" />
 
-<u>Efectos ambientales en la dinámica electrónica</u>
-
-La física de attosegundos muestra que el ambiente que rodea a un sistema
-físico actúa como un reservorio dinámico que donde se intercambian
-energía, fase e información. En estas condiciones la dinámica
-electrónica es el resultado de una competencia entre coherencia y
-acoplamiento ambiental. La física de attosegundos permite medir la
-emergencia de la decoherencia, cuantificar la interacción con el
-ambiente y revelar que estos efectos ocurren en escalas de attosegundos,
-de manera que transforma el “ruido ambiental” en un observable físico
-cuantificable y dinámico.
-
-<img src="../media/ch5/image91.png"
-style="width:6.13506in;height:3.23392in" />
-
-<img src="../media/ch5/image85.png"
-style="width:6.1375in;height:3.15196in" />
-
-En escalas ultrarrápidas el ambiente es una fuente de correlación y
-decoherencia que introduce tanto una correlación dinámica como una
-pérdida de coherencia (decoherencia).
-
-<img src="../media/ch5/image92.png"
-style="width:6.1375in;height:3.23529in" />
-
-<img src="../media/ch5/image93.png"
-style="width:6.13394in;height:3.19118in" />
-
-La cadena lógica del análisis del efecto ambiental comprende ocho
-procesos y tres tipos de herramientas que se aplican al desarrollo de
-tal cadena lógica.
-
-<img src="../media/ch5/image94.png"
-style="width:6.13403in;height:3.23529in" />
-
-<img src="../media/ch5/image95.png"
-style="width:6.13333in;height:3.12255in" />
-
-<img src="../media/ch5/image96.png"
-style="width:6.13611in;height:3.15686in" />
-
-<img src="../media/ch5/image97.png"
-style="width:6.13019in;height:3.21569in" />
-
-<img src="../media/ch5/image98.png"
-style="width:6.13603in;height:3.28431in" />
-
-<img src="../media/ch5/image99.png"
-style="width:6.1375in;height:3.425in" />
-
 **Aplicaciones en electrónica**
 
 <u>Electrónica de ondas de luz</u>
@@ -216,81 +166,7 @@ style="width:6.13681in;height:3.21569in" />
 <img src="../media/ch5/image106.png"
 style="width:6.13486in;height:3.22059in" />
 
-<u>Estados cuánticos en materiales y nanoestructuras</u>
-
-El diseño, la modificación y hasta la creación de estados cuánticos en
-materiales han posibilitado el control ultrarrápido y coherente de la
-dinámica de los electrones. Además, se han encontrado materiales que no
-pueden describirse en términos estáticos o mediante promedios
-temporales. En relación con el control ultrarrápido de estados
-cuánticos, ahora los campos láser intensos modifican la estructura
-electrónica del sólido (Ingeniería Floquet).
-
-<img src="../media/ch5/image107.png"
-style="width:6.13125in;height:3.20098in" />
-
-La acción de la física de attosegundos sobre materiales puede resumirse
-en términos de los siguientes siete procesos:
-
-<img src="../media/ch5/image108.png"
-style="width:6.13333in;height:3.36257in" />
-
-Las nanoestructuras son un laboratorio ideal donde se amplifican efectos
-de attosegundos en situaciones como el confinamiento cuántico de
-nanopartículas, la plasmónica ultrarrápida y el desarrollo de las
-antenas ópticas.
-
-<img src="../media/ch5/image109.png"
-style="width:6.1375in;height:3.27778in" />
-
-<img src="../media/ch5/image110.png"
-style="width:6.1375in;height:3.66082in" />
-
 **Aplicaciones en química**
-
-<u>Migración de cargas en átomos y moléculas</u>
-
-Cuando se excita o se ioniza un sistema atómico o molecular se crea una
-superposición coherente de estados electrónicos y la densidad
-electrónica cambia. En consecuencia, la migración de carga produce
-oscilaciones y redistribuciones de carga dentro del sistema. Esto no
-implica que un electrón “viaje” clásicamente, sino que su densidad de
-carga, que se expresa como una interferencia de estados electrónicos,
-sea el resultado de la superposición de múltiples oscilaciones
-ultrarrápidas.
-
-<img src="../media/ch5/image111.png"
-style="width:6.1375in;height:3.425in" />
-
-<img src="../media/ch5/image112.png"
-style="width:6.1375in;height:3.425in" />
-
-Antes de la física de attosegundos no existían técnicas para medir
-procesos en la escala de femtosegundos y la migración de carga era solo
-una predicción teórica que no se podía observar directamente. Hoy la
-estrategia de la física de attosegundos bombeo-sondeo (pumpá–probe)
-propone seguir la siguiente secuencia de procesos:
-
-<img src="../media/ch5/image113.png"
-style="width:6.1375in;height:3.425in" />
-
-La migración de carga es impulsada por la correlación electrón-electrón,
-implicando acoplamiento entre configuraciones electrónicas y evolución
-colectiva del sistema. Además, la migración de carga ocurre antes del
-movimiento nuclear porque la escala electrónica corresponde a tiempos
-medidos en attosegundos (10<sup>-18</sup> s) y la escala nuclear
-corresponde a tiempos en femtosegundos (10-<sup>15</sup> s).
-
-<img src="../media/ch5/image114.png"
-style="width:6.1375in;height:3.425in" />
-
-La física de attosegundos revela que la carga en moléculas no es
-estática ni localizada, sino que es dinámica, coherente y gobernada por
-interferencias cuánticas. La migración de carga ha pasado de ser una
-predicción teórica a un fenómeno observable en tiempo real que se puede
-medir, reconstruir y potencialmente controlar. Ahora ya es posible “ver”
-cómo la carga electrónica se reorganiza antes de que ocurra cualquier
-reacción química.
 
 <u>Control de reacciones químicas</u>
 
@@ -353,46 +229,6 @@ style="width:6.1375in;height:3.425in" />
 style="width:6.1375in;height:2.86528in" />
 
 **Aplicaciones en diagnósticos médicos**
-
-<u>Identificación de moléculas en muestras biológicas</u>
-
-La física de attosegundos permite identificar moléculas en muestras
-biológicas mediante la interacción de pulsos de luz extremadamente
-cortos con la materia, lo cual genera señales ópticas únicas. Estos
-pulsos tienen la capacidad de provocar en las moléculas la emisión de
-una señal que funciona como "huella dactilar" molecular, la cual permite
-revelar un conjunto de propiedades que constituyen la identidad cuántica
-dinámica específica de cada molécula presente en la muestra. Además,
-dada la dependencia del entorno químico es posible distinguir distintos
-estados de la misma molécula que podrán corresponder a diversas
-interacciones intermoleculares o a cambios conformacionales diferentes.
-
-<img src="../media/ch5/image122.png"
-style="width:6.1372in;height:3.14352in" />
-
-El disponer de una huella digital dinámica, en lugar de una “firma
-espectral” estática, permite obtener una firma en el
-espacio–tiempo–fase. Esta huella dactilar cuántica dinámica permite
-identificar la energía absorbida por la molécula y además, indica cómo y
-cuándo responden. Así es posible determinar, por ejemplo, tiempos de
-ionización específicos, la dinámica de migración de cargas y las fases
-electrónicas características de cada molécula.
-
-<img src="../media/ch5/image123.png"
-style="width:6.1375in;height:3.425in" />
-
-El correspondiente ciclo de identificación molecular comprende los
-siguientes procesos:
-
-<img src="../media/ch5/image124.png"
-style="width:6.1375in;height:3.22807in" />
-
-Las técnicas clave para conseguir tales huellas son: la interferometría
-RABBITT, el barrido de attosegundos (Attosecond Streaking) y la técnica
-HHG aplicada a moléculas.
-
-<img src="../media/ch5/image125.png"
-style="width:6.1375in;height:3.42431in" />
 
 <u>Realización de diagnósticos de enfermedades</u>
 
