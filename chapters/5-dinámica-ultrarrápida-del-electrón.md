@@ -50,19 +50,16 @@ Describir la duración en segundos de algunos fenómenos físicos y
 explicar el funcionamiento de algunos relojes.
 
 <ul>
-  <li>Medición del tiempo y definición del segundo</li>
-  
-  <li>Tipos de relojes</li>
-  
-    <ul style="list-style-type: none; padding-left: 30px;">
+  <li>Medición del tiempo y definición del segundo</li><br>
+    <li>Tipos de relojes</li><br>
+      <ul style="list-style-type: none; padding-left: 30px;">
       <li>Relojes primitivos</li>
       <li>Relojes mecánicos</li>
       <li>Relojes digitales</li>
       <li>Relojes atómicos</li>
-      <li>Semejanzas y diferencias en los relojes modernos</li>
+      <li>Semejanzas y diferencias en los relojes modernos</li><br>
     </ul>
-    
-  <li>Participación del láser en el funcionamiento de los relojes atómicos</li>
+      <li>Participación del láser en el funcionamiento de los relojes atómicos</li>
 </ul>
 </div>
 <img src="../media/ch5/image2.png"
