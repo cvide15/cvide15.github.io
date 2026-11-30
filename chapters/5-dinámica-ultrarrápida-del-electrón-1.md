@@ -3,7 +3,7 @@
 En esta sección describimos la necesidad de definir distintas unidades
 de tiempo para cuantificar duraciones de eventos ultrarrápidos, para
 luego considerar dispositivos mecánicos y electrónicos que permiten
-medir distintas duraciones temporales y finalmente explorar la
+medir distintas duraciones temporales y finalmente, para explorar la
 participación de laser en el funcionamiento de los relojes atómicos.
 
 No podemos observar en detalle movimientos extremadamente rápidos como
@@ -271,11 +271,7 @@ un recipiente. Si el flujo es aproximadamente constante, el volumen de
 agua en movimiento será la medida del tiempo que tarda el agua en entrar
 o en salir.
 
-En la Europa medieval (siglos V a XV), los relojes de vela la cantidad
-de cera derretida indicaba el tiempo transcurrido. En los relojes de
-arena, que aparecieron hace unos 1200 años, la cantidad de material en
-movimiento no se agota, se vuelve a utilizar simplemente volteando el
-reloj.
+En la Europa medieval (siglos V a XV), la cantidad de cera derretida indicaba el tiempo transcurrido en los relojes de vela. En los relojes de arena, que aparecieron hace unos 1,200 años, la cantidad de material en movimiento no se agotaba, se volvía a utilizar simplemente volteando el reloj.
 
 <img src="../media/ch5/image16.png"
 style="width:6.05383in;height:3.46467in" />
@@ -576,7 +572,7 @@ style="width:6.1375in;height:3.42292in" />
 style="width:6.1375in;height:3.42292in" />
 
 El láser cumple tres funciones simultáneas en los relojes atómicos: (1)
-es una sonda que prueba, (2) establece una regla de ajuste y (3) se
+es una sonda de prueba, (2) establece una regla de ajuste y (3) se
 convierte en un oscilador.
 
 <img src="../media/ch5/image28.png"
