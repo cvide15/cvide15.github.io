@@ -1,4 +1,4 @@
-**7.1. Teoría cinética de gases y Termodinámica**
+## 7.1. Teoría cinética de gases y Termodinámica
 
 Esta sección 7.1 está dedicada al tratamiento del concepto de energía y
 consta de dos partes: (1) la descripción básica del desarrollo inicial
