@@ -1,6 +1,7 @@
 
 # Capítulo 6: Energía, Tecnología y Comunicación
 
+<div style="border: 5px solid #d0d7de; border-radius: 6px; padding: 16px; margin-bottom: 16px;">
 Este es el primer capítulo del segundo volumen de la serie Temas de
 Física Moderna, el dedicado a la Energía, uno de los conceptos claves en
 el estudio de los fenómenos físicos. Como su título lo indica,
@@ -56,9 +57,8 @@ corresponden a narrativas de legitimación y difusión características de
 innovación y liderazgo, como es el caso de las Conferencias Nobel que
 consideramos en esta sección.
 
-Las diapositivas e infografías contenidas en este capítulo han sido
-generadas por el programa NotebookLM basadas en documentos elaborados
-por el autor.
+Todas las imágenes incluidas en este capítulo han sido generadas por el Programa NotebookLM basadas en fuentes elaboradas por el autor.
+</div>
 
 <img
 src="../media/ch6/image1.png"
@@ -66,6 +66,8 @@ style="width:6.20208in;height:3.46181in" />
 
 **OBJETIVOS Y CONTENIDOS DE LAS SECCIONES**
 
+<div style="border: 5px solid #d0d7de; border-radius: 6px; padding: 16px; margin-bottom: 16px;">
+  
 **6.1. La energía, sus transformaciones y condiciones de conservación**
 
 Considerar ejemplos prácticos de transformaciones energéticas en
@@ -86,10 +88,13 @@ describir los datos bibliográficos de algunas publicaciones relevantes.
 
 - Etapas y publicaciones que describen la evolución del concepto de
   energía
+</div>
 
 <img
 src="../media/ch6/image2.png"
 style="width:6.20208in;height:3.46181in" />
+
+<div style="border: 5px solid #d0d7de; border-radius: 6px; padding: 16px; margin-bottom: 16px;">
 
 **6.2. Transformaciones de energía y funcionamiento de fotoceldas y
 diodos emisores de luz (LED)**
@@ -119,10 +124,13 @@ El diodo emisor de luz como dispositivo ahorrador de energía
 
 - Premio Nobel de Física de 2014 a Isamu Akasaki**,** Hiroshi Amano
   **y** Shuji Nakamura
+</div>
 
 <img
 src="../media/ch6/image3.png"
 style="width:6.20208in;height:3.46181in" />
+
+<div style="border: 5px solid #d0d7de; border-radius: 6px; padding: 16px; margin-bottom: 16px;">
 
 **6.3. La cuarteta de la comunicación**
 
@@ -144,6 +152,7 @@ según las características de la cuarteta de la comunicación.
 
 - Ejemplo de Discurso: Conferencia Nobel de Kai Siegbahn acerca de
   espectroscopía electrónica
+</div>
 
 <img
 src="../media/ch6/image4.png"
