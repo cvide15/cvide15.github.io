@@ -179,8 +179,7 @@ Las etapas del experimento de Generación de Armónicos de Alto Orden
 (HHG) desarrollado por Anne L'Huillier son las siguientes: 1.
 Preparación del sistema experimental, 2. Ionización por efecto túnel, 3.
 Aceleración del electrón en el campo láser y reencuentro con el ion, 4.
-Recombinación y emisión de armónicos y *  
-*5. Formación y detección del espectro HHG.
+Recombinación y emisión de armónicos y 5. Formación y detección del espectro HHG.
 
 <img src="../media/ch5/image38.png"
 style="width:6.03396in;height:3.29444in" />
