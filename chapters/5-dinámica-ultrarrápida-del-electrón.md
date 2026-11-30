@@ -12,8 +12,7 @@ La brevedad temporal del attosegundo como unidad se refleja en la
 magnitud de lo que se puede detectar y describir. La velocidad de la luz
 es 3. 0 x 10<sup>8</sup> m/s, el radio del átomo mide algunos angstroms
 (1 Å = 10<sup>-10</sup> m) y el radio estimado del electrón es 2.82 x
-10<sup>-15</sup> m. Esto significa que la luz atraviesa un átomo en
-tiempos del orden de 3.0 x 10<sup>-19</sup> s y un electrón como en 3.0
+10<sup>-15</sup> m. Por consiguiente, la luz atraviesa un átomo en 3.0 x 10<sup>-19</sup> s y un electrón como en 3.0
 x 10<sup>-24</sup> s. Evidentemente la luz no atraviesa estas
 estructuras microscópicas como si fueran esferitas diminutas. No se
 trata de medir los tiempos de esos tránsitos directos a través de lo muy
