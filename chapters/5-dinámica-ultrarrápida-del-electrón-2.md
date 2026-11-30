@@ -215,7 +215,7 @@ resolución de attosegundos.
 
 Cabe aclarar que si bien desde 1987 se produjeron y entendieron los
 espectros HHG, el avance en la identificación y prueba de pulsos de
-attosegundos ocurrió hasta 2001con los experimentos de Pierre Agostini y
+attosegundos ocurrió hasta 2001 con los experimentos de Pierre Agostini y
 Ferenc Krausz.
 
 <img src="../media/ch5/image41.png"
