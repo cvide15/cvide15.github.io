@@ -57,8 +57,8 @@ explicar el funcionamiento de algunos relojes.
       <li>Relojes mecánicos</li>
       <li>Relojes digitales</li>
       <li>Relojes atómicos</li>
-      <li>Semejanzas y diferencias en los relojes modernos</li><br>
-    </ul>
+      <li>Semejanzas y diferencias en los relojes modernos</li>
+    </ul><br>
       <li>Participación del láser en el funcionamiento de los relojes atómicos</li>
 </ul>
 </div>
