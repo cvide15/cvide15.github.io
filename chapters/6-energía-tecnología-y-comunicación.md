@@ -68,7 +68,7 @@ style="width:6.20208in;height:3.46181in" />
 
 <div style="border: 5px solid #d0d7de; border-radius: 6px; padding: 16px; margin-bottom: 16px;">
   
-**6.1. La energía, sus transformaciones y condiciones de conservación**
+## 6.1. La energía, sus transformaciones y condiciones de conservación
 
 Considerar ejemplos prácticos de transformaciones energéticas en
 sistemas tales como el Sol, la turbina hidroeléctrica, el motor de
@@ -96,8 +96,7 @@ style="width:6.20208in;height:3.46181in" />
 
 <div style="border: 5px solid #d0d7de; border-radius: 6px; padding: 16px; margin-bottom: 16px;">
 
-**6.2. Transformaciones de energía y funcionamiento de fotoceldas y
-diodos emisores de luz (LED)**
+## 6.2. Transformaciones de energía y funcionamiento de fotoceldas y diodos emisores de luz (LED)
 
 Describir los desarrollos conceptuales y las aplicaciones tecnológicas
 mayormente conectadas con transformaciones energéticas que caracterizan
@@ -130,7 +129,7 @@ style="width:6.20208in;height:3.46181in" />
 
 <div style="border: 5px solid #d0d7de; border-radius: 6px; padding: 16px; margin-bottom: 16px;">
 
-**6.3. La cuarteta de la comunicación**
+## 6.3. La cuarteta de la comunicación
 
 Describir los componentes de la cuarteta de la comunicación (Diagramas,
 Diseños, Diálogos y Discursos) y dar ejemplos de aplicación de estas
