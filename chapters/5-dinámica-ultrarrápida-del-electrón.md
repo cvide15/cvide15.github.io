@@ -51,7 +51,9 @@ explicar el funcionamiento de algunos relojes.
 
 <ul>
   <li>Medición del tiempo y definición del segundo</li>
+  
   <li>Tipos de relojes</li>
+  
     <ul style="list-style-type: none; padding-left: 30px;">
       <li>Relojes primitivos</li>
       <li>Relojes mecánicos</li>
@@ -59,6 +61,7 @@ explicar el funcionamiento de algunos relojes.
       <li>Relojes atómicos</li>
       <li>Semejanzas y diferencias en los relojes modernos</li>
     </ul>
+    
   <li>Participación del láser en el funcionamiento de los relojes atómicos</li>
 </ul>
 </div>
