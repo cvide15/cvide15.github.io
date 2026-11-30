@@ -3,8 +3,7 @@
 El objetivo de esta sección es describir algunas aplicaciones de la
 física de attosegundos en los siguientes dominios científicos y
 tecnológicos: física fundamental, ciencia de materiales, electrónica,
-química y diagnósticos médicos. En cada caso seleccionamos dos
-aplicaciones para ilustrar el paso de la observación detallada a la
+química y diagnósticos médicos. Ilustramos cada dominio con un ejemplo de aplicación que muestra el paso de la observación detallada a la
 ingeniería basada en el control a nivel cuántico de la dinámica
 electrónica.
 
