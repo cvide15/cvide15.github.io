@@ -1,6 +1,6 @@
----
-title: "Capítulo 7: Cuantización de la energía de radiación del cuerpo negro"
----
+
+# Capítulo 7: Cuantización de la energía de radiación del cuerpo negro
+
 
 <img
 src="../media/ch7/image1.png"
@@ -71,7 +71,7 @@ style="width:6.1375in;height:3.42569in" />
 
 **OBJETIVOS Y CONTENIDOS DE LAS SECCIONES**
 
-**7.1. Teoría cinética de gases y Termodinámica**
+## 7.1. Teoría cinética de gases y Termodinámica
 
 Revisar las primeras aportaciones al desarrollo de la teoría cinética de
 los gases y considerar las contribuciones a la construcción de la
@@ -95,7 +95,7 @@ Prigogine](https://www.nobelprize.org/prizes/chemistry/1977/prigogine/facts/).
 src="../media/ch7/image3.png"
 style="width:6.1375in;height:3.99405in" />
 
-**7.2. Energía cuantizada de la radiación del cuerpo negro**
+## 7.2. Energía cuantizada de la radiación del cuerpo negro
 
 Describir cómo y porqué la solución al problema de la radiación
 electromagnética del cuerpo negro requirió de la cuantización de la
@@ -113,7 +113,7 @@ cuántica de Einstein, Bohr, Heisenberg y Schrödinger.
 src="../media/ch7/image4.png"
 style="width:5.58333in;height:3.42569in" />
 
-**7.3. Componentes de la Conferencia Nobel de Max Planck**
+## 7.3. Componentes de la Conferencia Nobel de Max Planck
 
 Describir el contenido de la Conferencia presentada en 1919 por [Max
 Karl Ernst Ludwig
