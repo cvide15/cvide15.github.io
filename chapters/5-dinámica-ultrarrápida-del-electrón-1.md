@@ -46,26 +46,27 @@ mecanismos de medición (M).
 <table style="width: 100%; border-collapse: collapse; border: 1px solid black;">
   <tbody>
     <tr>
-      <td colspan="4" style="border: 1px solid black; padding: 6px; text-align: center; vertical-align: middle; color: black;">
-        <strong>Tabla 5.2. Arquitectura del sistema (A) y Mecanismo de medición (M)</strong>
+      <td colspan="3" style="border: 1px solid black; padding: 6px; text-align: center; vertical-align: middle; color: black;">
+        <strong>Tabla 5.2. Componentes de los procedimientos usados para medir tiempos</strong>
       </td>
     </tr>
     <tr>
-      <td style="width: 5%; border: 1px solid black; padding: 6px; text-align: center; vertical-align: middle;"></td>
-      <td style="width: 22%; border: 1px solid black; padding: 6px; text-align: center; vertical-align: middle;">
+      <td style="width: 26%; border: 1px solid black; padding: 6px; text-align: center; vertical-align: middle;">
         Componente
       </td>
-      <td style="width: 43%; border: 1px solid black; padding: 6px; text-align: center; vertical-align: middle;">
+      <td style="width: 38%; border: 1px solid black; padding: 6px; text-align: center; vertical-align: middle;">
         Navegación antigua
       </td>
-      <td style="width: 30%; border: 1px solid black; padding: 6px; text-align: center; vertical-align: middle;">
+      <td style="width: 36%; border: 1px solid black; padding: 6px; text-align: center; vertical-align: middle;">
         Relojes modernos
       </td>
     </tr>
     <tr>
-      <td rowspan="4" style="border: 1px solid black; padding: 6px; text-align: center; vertical-align: middle;">
-        A
+      <td colspan="3" style="border: 1px solid black; padding: 6px; text-align: center; vertical-align: middle; color: black;">
+        <strong>Arquitectura del sistema (A)</strong>
       </td>
+    </tr>
+    <tr>
       <td style="border: 1px solid black; padding: 6px; text-align: center; vertical-align: middle;">
         Fuente del fenómeno
       </td>
@@ -110,9 +111,11 @@ mecanismos de medición (M).
       </td>
     </tr>
     <tr>
-      <td rowspan="4" style="border: 1px solid black; padding: 6px; text-align: center; vertical-align: middle;">
-        M
+      <td colspan="3" style="border: 1px solid black; padding: 6px; text-align: center; vertical-align: middle; color: black;">
+        <strong>Mecanismo de medición (M)</strong>
       </td>
+    </tr>
+    <tr>
       <td style="border: 1px solid black; padding: 6px; text-align: center; vertical-align: middle;">
         Dispositivo base
       </td>
