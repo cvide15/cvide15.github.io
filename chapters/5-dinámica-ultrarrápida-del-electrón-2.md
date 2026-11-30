@@ -397,16 +397,127 @@ el dominio de la energía que trata el tiempo como un corrimiento
 energético de manera que los desplazamientos en el espectro son
 observables.
 
-| Tabla 5.5. Comparación estructural de los tres métodos |                                  |                                  |                                   |
-|--------------------------------------------------------|----------------------------------|----------------------------------|-----------------------------------|
-| Aspecto                                                | HHG                              | RABBITT                          | Attosecond streaking              |
-| Función principal                                      | Generación de pulsos attosegundo | Medición interferométrica        | Medición temporal directa         |
-| Tipo de proceso                                        | No lineal fuerte                 | Interferencia cuántica           | Mapeo campo-tiempo                |
-| Qué mide                                               | Espectro de armónicos            | Fase relativa entre armónicos    | Campo eléctrico instantáneo       |
-| Resolución temporal                                    | Indirecta                        | ~decenas de attosegundos         | ~attosegundos o sub-attosegundos  |
-| Dominio                                                | Frecuencia → tiempo              | Frecuencia ↔ tiempo              | Tiempo directo                    |
-| Requiere IR auxiliar                                   | No                               | Si                               | Si                                |
-| Salida                                                 | Peine de armónicos               | Oscilaciones en bandas laterales | Espectro desplazado de electrones |
+<table style="width: 100%; border-collapse: collapse; border: 1px solid black;">
+  <tbody>
+    <tr>
+      <td colspan="4" style="border: 1px solid black; padding: 6px; text-align: center; vertical-align: middle; color: black;">
+        <strong>Tabla 5.5. Comparación estructural de los tres métodos</strong>
+      </td>
+    </tr>
+    <tr>
+      <td style="width: 25%; border: 1px solid black; padding: 6px; text-align: center; vertical-align: middle;">
+        Aspecto
+      </td>
+      <td style="width: 25%; border: 1px solid black; padding: 6px; text-align: center; vertical-align: middle;">
+        HHG
+      </td>
+      <td style="width: 25%; border: 1px solid black; padding: 6px; text-align: center; vertical-align: middle;">
+        RABBITT
+      </td>
+      <td style="width: 25%; border: 1px solid black; padding: 6px; text-align: center; vertical-align: middle;">
+        Attosecond streaking
+      </td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid black; padding: 6px; text-align: left; vertical-align: middle;">
+        Función principal
+      </td>
+      <td style="border: 1px solid black; padding: 6px; text-align: left; vertical-align: middle;">
+        Generación de pulsos attosegundo
+      </td>
+      <td style="border: 1px solid black; padding: 6px; text-align: left; vertical-align: middle;">
+        Medición interferométrica
+      </td>
+      <td style="border: 1px solid black; padding: 6px; text-align: left; vertical-align: middle;">
+        Medición temporal directa
+      </td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid black; padding: 6px; text-align: left; vertical-align: middle;">
+        Tipo de proceso
+      </td>
+      <td style="border: 1px solid black; padding: 6px; text-align: left; vertical-align: middle;">
+        No lineal fuerte
+      </td>
+      <td style="border: 1px solid black; padding: 6px; text-align: left; vertical-align: middle;">
+        Interferencia cuántica
+      </td>
+      <td style="border: 1px solid black; padding: 6px; text-align: left; vertical-align: middle;">
+        Mapeo campo-tiempo
+      </td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid black; padding: 6px; text-align: left; vertical-align: middle;">
+        Qué mide
+      </td>
+      <td style="border: 1px solid black; padding: 6px; text-align: left; vertical-align: middle;">
+        Espectro de armónicos
+      </td>
+      <td style="border: 1px solid black; padding: 6px; text-align: left; vertical-align: middle;">
+        Fase relativa entre armónicos
+      </td>
+      <td style="border: 1px solid black; padding: 6px; text-align: left; vertical-align: middle;">
+        Campo eléctrico instantáneo
+      </td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid black; padding: 6px; text-align: left; vertical-align: middle;">
+        Resolución temporal
+      </td>
+      <td style="border: 1px solid black; padding: 6px; text-align: left; vertical-align: middle;">
+        Indirecta
+      </td>
+      <td style="border: 1px solid black; padding: 6px; text-align: left; vertical-align: middle;">
+        ~decenas de attosegundos
+      </td>
+      <td style="border: 1px solid black; padding: 6px; text-align: left; vertical-align: middle;">
+        ~attosegundos o sub-attosegundos
+      </td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid black; padding: 6px; text-align: left; vertical-align: middle;">
+        Dominio
+      </td>
+      <td style="border: 1px solid black; padding: 6px; text-align: left; vertical-align: middle;">
+        Frecuencia &rarr; tiempo
+      </td>
+      <td style="border: 1px solid black; padding: 6px; text-align: left; vertical-align: middle;">
+        Frecuencia &harr; tiempo
+      </td>
+      <td style="border: 1px solid black; padding: 6px; text-align: left; vertical-align: middle;">
+        Tiempo directo
+      </td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid black; padding: 6px; text-align: left; vertical-align: middle;">
+        Requiere IR auxiliar
+      </td>
+      <td style="border: 1px solid black; padding: 6px; text-align: left; vertical-align: middle;">
+        No
+      </td>
+      <td style="border: 1px solid black; padding: 6px; text-align: left; vertical-align: middle;">
+        Si
+      </td>
+      <td style="border: 1px solid black; padding: 6px; text-align: left; vertical-align: middle;">
+        Si
+      </td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid black; padding: 6px; text-align: left; vertical-align: middle;">
+        Salida
+      </td>
+      <td style="border: 1px solid black; padding: 6px; text-align: left; vertical-align: middle;">
+        Peine de armónicos
+      </td>
+      <td style="border: 1px solid black; padding: 6px; text-align: left; vertical-align: middle;">
+        Oscilaciones en bandas laterales
+      </td>
+      <td style="border: 1px solid black; padding: 6px; text-align: left; vertical-align: middle;">
+        Espectro desplazado de electrones
+      </td>
+    </tr>
+  </tbody>
+</table>
 
 La acción del campo IR cambia el ímpetu del electrón liberado y en
 consecuencia su energía: la determinación del instante de liberación del
