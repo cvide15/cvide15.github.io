@@ -225,35 +225,48 @@ style="width:6.1375in;height:3.425in" />
 src="../media/ch7/image16.png"
 style="width:6.1375in;height:3.42431in" />
 
-<table border="1">
+<table style="width: 100%; max-width: 780px; border-collapse: collapse; border: 1.5px solid #000000; font-family: 'Times New Roman', Times, serif; color: #000000; background-color: #ffffff;">
   <tbody>
     <tr>
-      <td valign="top">
-        <p align="center"><strong>James Prescott Joule (1818-1889)</strong></p>
-        <ul>
-          <li>Demostró experimentalmente la equivalencia entre trabajo mecánico y calor: el calor es una forma de energía y existe una equivalencia precisa entre el trabajo mecánico y el calor. Esto sentó las bases de la primera ley de la termodinámica que expresa el principio de conservación de la energía.</li>
-          <li>Cuantificó la relación entre trabajo y calor, obteniendo el llamado equivalente mecánico del calor.</li>
-        </ul>
-      </td>
-      <td width="230" align="center" valign="middle">
-        <img src="../media/ch7/image17.jpeg" width="210" alt="James Prescott Joule" />
+      <td colspan="2" style="border: 1px solid #000000; padding: 6px 10px; text-align: center; font-size: 20px;">
+        James Prescott Joule (1818-1889)
       </td>
     </tr>
     <tr>
-      <td colspan="2">
-        <ul>
-          <li>Estudió la expansión libre de los gases y mostró que, para un gas ideal, la energía interna depende únicamente de la temperatura y no del volumen (efecto Joule).</li>
-          <li>Investigó el calentamiento producido por el paso de corriente eléctrica a través de un conductor y concluyó que el calor generado es proporcional al cuadrado de la corriente, a la resistencia eléctrica al tiempo durante el cual circula la corriente (efecto Joule–Lenz).</li>
+      <td style="width: 210px; border: 1px solid #000000; padding: 0; vertical-align: top;">
+        <img src="../media/ch7/image17.jpeg" width="210" alt="James Prescott Joule" style="display: block;" />
+      </td>
+      <td style="border: 1px solid #000000; padding: 12px 15px; vertical-align: middle; font-size: 15.5px; line-height: 1.4;">
+        <ul style="margin: 0; padding-left: 22px;">
+          <li style="margin-bottom: 10px; padding-left: 6px; text-align: justify;">
+            Demostró experimentalmente la equivalencia entre trabajo mecánico y calor: el calor es una forma de energía y existe una equivalencia precisa entre el trabajo mecánico y el calor. Esto sentó las bases de la primera ley de la termodinámica que expresa el principio de conservación de la energía.
+          </li>
+          <li style="padding-left: 6px; text-align: justify;">
+            Cuantificó la relación entre trabajo y calor, obteniendo el llamado equivalente mecánico del calor.
+          </li>
         </ul>
       </td>
     </tr>
     <tr>
-      <td colspan="2">
-        Fuente: <a href="https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Joule.jpg/330px-Joule.jpg">https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Joule.jpg/330px-Joule.jpg</a>
+      <td colspan="2" style="border: 1px solid #000000; padding: 10px 15px; font-size: 15.5px; line-height: 1.4;">
+        <ul style="margin: 0; padding-left: 22px;">
+          <li style="margin-bottom: 6px; padding-left: 6px; text-align: justify;">
+            Estudió la expansión libre de los gases y mostró que, para un gas ideal, la energía interna depende únicamente de la temperatura y no del volumen (efecto Joule).
+          </li>
+          <li style="padding-left: 6px; text-align: justify;">
+            Investigó el calentamiento producido por el paso de corriente eléctrica a través de un conductor y concluyó que el calor generado es proporcional al cuadrado de la corriente, a la resistencia eléctrica al tiempo durante el cual circula la corriente (efecto Joule–Lenz).
+          </li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td colspan="2" style="border: 1px solid #000000; padding: 6px 12px; font-size: 15px;">
+        Fuente: https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Joule.jpg/330px-Joule.jpg
       </td>
     </tr>
   </tbody>
 </table>
+
 
 
 
