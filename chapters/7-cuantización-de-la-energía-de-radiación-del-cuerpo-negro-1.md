@@ -268,12 +268,10 @@ style="width:2.12292in;height:2.15in" alt="James Prescott Joule" style="display:
   </tbody>
 </table>
 
-
-
 <table style="width: 100%; max-width: 780px; border-collapse: collapse; border: 1.5px solid #000000; font-family: 'Times New Roman', Times, serif; color: #000000; background-color: #ffffff;">
   <tbody>
     <tr>
-      <td colspan="2" style="border: 1px solid #000000; padding: 6px 10px; text-align: center; font-size: 20px;">
+      <td colspan="2" style="border: 1px solid #000000; padding: 6px 10px; text-align: center; font-size: 20px; font-weight: bold;">
         James Prescott Joule (1818-1889)
       </td>
     </tr>
@@ -281,13 +279,12 @@ style="width:2.12292in;height:2.15in" alt="James Prescott Joule" style="display:
       <td style="width: 210px; border: 1px solid #000000; padding: 0; vertical-align: top;">
         <img src="../media/ch7/image17.jpeg" style="width: 2.12292in; height: 2.15in; display: block;" alt="James Prescott Joule" />
       </td>
-      <!-- COLUMNA MODIFICADA CON MENOS ESPACIOS EN BLANCO -->
-      <td style="border: 1px solid #000000; padding: 4px 8px; vertical-align: top; font-size: 15.5px; line-height: 1.15;">
-        <ul style="margin: 0; padding-left: 16px;">
-          <li style="margin-bottom: 4px; padding-left: 2px; text-align: justify;">
+      <td style="border: 1px solid #000000; padding: 12px 15px; vertical-align: middle; font-size: 15.5px; line-height: 1.4;">
+        <ul style="margin: 0; padding-left: 22px;">
+          <li style="margin-bottom: 10px; padding-left: 6px; text-align: justify;">
             Demostró experimentalmente la equivalencia entre trabajo mecánico y calor: el calor es una forma de energía y existe una equivalencia precisa entre el trabajo mecánico y el calor. Esto sentó las bases de la primera ley de la termodinámica que expresa el principio de conservación de la energía.
           </li>
-          <li style="margin: 0; padding-left: 2px; text-align: justify;">
+          <li style="padding-left: 6px; text-align: justify;">
             Cuantificó la relación entre trabajo y calor, obteniendo el llamado equivalente mecánico del calor.
           </li>
         </ul>
@@ -307,7 +304,7 @@ style="width:2.12292in;height:2.15in" alt="James Prescott Joule" style="display:
     </tr>
     <tr>
       <td colspan="2" style="border: 1px solid #000000; padding: 6px 12px; font-size: 15px;">
-        Fuente: https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Joule.jpg/330px-Joule.jpg
+        Fuente: <a href="https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Joule.jpg/330px-Joule.jpg" style="color: #1a0dab; text-decoration: underline;">https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Joule.jpg/330px-Joule.jpg</a>
       </td>
     </tr>
   </tbody>
@@ -315,52 +312,6 @@ style="width:2.12292in;height:2.15in" alt="James Prescott Joule" style="display:
 
 
 
-
-
-
-<table>
-<colgroup>
-<col style="width: 20%" />
-<col style="width: 79%" />
-</colgroup>
-<thead>
-<tr class="header">
-<th colspan="2">James Prescott Joule (1818-1889)</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td><img
-src="../media/ch7/image17.jpeg"
-style="width:1.32292in;height:1.25in" /></td>
-<td><ul>
-<li><p>Demostró experimentalmente la equivalencia entre trabajo mecánico
-y calor: el calor es una forma de energía y existe una equivalencia
-precisa entre el trabajo mecánico y el calor. Esto sentó las bases de la
-primera ley de la termodinámica que expresa el principio de conservación
-de la energía.</p></li>
-<li><p>Cuantificó la relación entre trabajo y calor, obteniendo el
-llamado equivalente mecánico del calor.</p></li>
-</ul></td>
-</tr>
-<tr class="even">
-<td colspan="2"><ul>
-<li><p>Estudió la expansión libre de los gases y mostró que, para un gas
-ideal, la energía interna depende únicamente de la temperatura y no del
-volumen (efecto Joule).</p></li>
-<li><p>Investigó el calentamiento producido por el paso de corriente
-eléctrica a través de un conductor y concluyó que el calor generado es
-proporcional al cuadrado de la corriente, a la resistencia eléctrica y
-al tiempo durante el cual circula la corriente (efecto
-Joule–Lenz).</p></li>
-</ul></td>
-</tr>
-<tr class="odd">
-<td colspan="2">Fuente:
-https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Joule.jpg/330px-Joule.jpg</td>
-</tr>
-</tbody>
-</table>
 
 <table>
 <colgroup>
