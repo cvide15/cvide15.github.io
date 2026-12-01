@@ -228,49 +228,6 @@ style="width:6.1375in;height:3.42431in" />
 <table style="width: 100%; max-width: 780px; border-collapse: collapse; border: 1.5px solid #000000; font-family: 'Times New Roman', Times, serif; color: #000000; background-color: #ffffff;">
   <tbody>
     <tr>
-      <td colspan="2" style="border: 1px solid #000000; padding: 6px 10px; text-align: center; font-size: 20px;">
-        James Prescott Joule (1818-1889)
-      </td>
-    </tr>
-    <tr>
-      <td style="width: 210px; border: 1px solid #000000; padding: 0; vertical-align: top;">
-        <img src="../media/ch7/image17.jpeg"
-style="width:2.12292in;height:2.15in" alt="James Prescott Joule" style="display: block;" />
-      </td>
-      <td style="border: 1px solid #000000; padding: 12px 15px; vertical-align: middle; font-size: 15.5px; line-height: 1.4;">
-        <ul style="margin: 0; padding-left: 22px;">
-          <li style="margin-bottom: 10px; padding-left: 6px; text-align: justify;">
-            Demostró experimentalmente la equivalencia entre trabajo mecánico y calor: el calor es una forma de energía y existe una equivalencia precisa entre el trabajo mecánico y el calor. Esto sentó las bases de la primera ley de la termodinámica que expresa el principio de conservación de la energía.
-          </li>
-          <li style="padding-left: 6px; text-align: justify;">
-            Cuantificó la relación entre trabajo y calor, obteniendo el llamado equivalente mecánico del calor.
-          </li>
-        </ul>
-      </td>
-    </tr>
-    <tr>
-      <td colspan="2" style="border: 1px solid #000000; padding: 10px 15px; font-size: 15.5px; line-height: 1.4;">
-        <ul style="margin: 0; padding-left: 22px;">
-          <li style="margin-bottom: 6px; padding-left: 6px; text-align: justify;">
-            Estudió la expansión libre de los gases y mostró que, para un gas ideal, la energía interna depende únicamente de la temperatura y no del volumen (efecto Joule).
-          </li>
-          <li style="padding-left: 6px; text-align: justify;">
-            Investigó el calentamiento producido por el paso de corriente eléctrica a través de un conductor y concluyó que el calor generado es proporcional al cuadrado de la corriente, a la resistencia eléctrica al tiempo durante el cual circula la corriente (efecto Joule–Lenz).
-          </li>
-        </ul>
-      </td>
-    </tr>
-    <tr>
-      <td colspan="2" style="border: 1px solid #000000; padding: 6px 12px; font-size: 15px;">
-        Fuente: https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Joule.jpg/330px-Joule.jpg
-      </td>
-    </tr>
-  </tbody>
-</table>
-
-<table style="width: 100%; max-width: 780px; border-collapse: collapse; border: 1.5px solid #000000; font-family: 'Times New Roman', Times, serif; color: #000000; background-color: #ffffff;">
-  <tbody>
-    <tr>
       <td colspan="2" style="border: 1px solid #000000; padding: 6px 10px; text-align: center; font-size: 20px; font-weight: bold;">
         James Prescott Joule (1818-1889)
       </td>
@@ -310,6 +267,49 @@ style="width:2.12292in;height:2.15in" alt="James Prescott Joule" style="display:
   </tbody>
 </table>
 
+
+<table style="width: 100%; max-width: 780px; border-collapse: collapse; border: 1.5px solid #000000; font-family: 'Times New Roman', Times, serif; color: #000000; background-color: #ffffff;">
+  <tbody>
+    <tr>
+      <td colspan="2" style="border: 1px solid #000000; padding: 6px 10px; text-align: center; font-size: 20px; font-weight: bold;">
+        Julius Robert Mayer (1814-1878)
+      </td>
+    </tr>
+    <tr>
+      <td style="width: 185px; border: 1px solid #000000; padding: 0; vertical-align: top;">
+        <img src="../media/ch7/image18.jpeg" alt="Julius Robert Mayer" style="width: 185px; height: auto; display: block;" />
+      </td>
+      <td style="border: 1px solid #000000; padding: 8px 12px; vertical-align: middle; font-family: Arial, Helvetica, sans-serif; font-size: 14.5px; line-height: 1.35;">
+        <ul style="margin: 0; padding-left: 20px;">
+          <li style="margin-bottom: 6px; padding-left: 6px; text-align: justify;">
+            Formuló el principio universal de conservación de la energía y unificó fenómenos mecánicos, térmicos, químicos y biológicos bajo este mismo principio general.
+          </li>
+          <li style="margin-bottom: 6px; padding-left: 6px; text-align: justify;">
+            Contribuyó a la formulación del principio de conservación de la energía aportando argumentos teóricos y conceptuales más que realizando experimentos cuantitativos.
+          </li>
+          <li style="margin: 0; padding-left: 6px; text-align: justify;">
+            Propuso que el calor y el trabajo mecánico son manifestaciones diferentes pero equivalentes de una misma magnitud física.
+          </li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td colspan="2" style="border: 1px solid #000000; padding: 8px 15px; font-size: 15px; line-height: 1.35;">
+        <ul style="margin: 0; padding-left: 22px;">
+          <li style="margin: 0; padding-left: 6px; text-align: justify;">
+            Partió de observaciones fisiológicas y razonamientos físicos cuando advirtió que el calor corporal procede de transformaciones químicas y que existe una equivalencia general entre diferentes formas de energía.
+          </li>
+        </ul>
+      </td>
+    </tr>
+
+    <tr>
+      <td colspan="2" style="border: 1px solid #000000; padding: 6px 12px; font-size: 15px; word-break: break-all;">
+        Fuente:<a href="https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Julius_Robert_Mayer_von_Friedrich_Berrer_%28portrait%29.jpg/500px-Julius_Robert_Mayer_von_Friedrich_Berrer_%28portrait%29.jpg" style="color: #1a0dab; text-decoration: underline;">https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Julius_Robert_Mayer_von_Friedrich_Berrer_%28portrait%29.jpg/500px-Julius_Robert_Mayer_von_Friedrich_Berrer_%28portrait%29.jpg</a>
+      </td>
+    </tr>
+  </tbody>
+</table>
 
 
 
