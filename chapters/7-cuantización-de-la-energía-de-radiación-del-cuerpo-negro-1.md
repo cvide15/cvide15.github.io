@@ -235,7 +235,7 @@ style="width:6.1375in;height:3.42431in" />
     <tr>
       <td style="width: 210px; border: 1px solid #000000; padding: 0; vertical-align: top;">
         <img src="../media/ch7/image17.jpeg"
-style="width:1.82292in;height:1.85in" alt="James Prescott Joule" style="display: block;" />
+style="width:2.12292in;height:2.15in" alt="James Prescott Joule" style="display: block;" />
       </td>
       <td style="border: 1px solid #000000; padding: 12px 15px; vertical-align: middle; font-size: 15.5px; line-height: 1.4;">
         <ul style="margin: 0; padding-left: 22px;">
