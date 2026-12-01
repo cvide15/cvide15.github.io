@@ -268,6 +268,52 @@ style="width:6.1375in;height:3.42431in" />
 </table>
 
 
+<table style="width: 100%; max-width: 780px; border-collapse: collapse; border: 1.5px solid #000000; font-family: 'Times New Roman', Times, serif; font-size: 10pt; color: #000000; background-color: #ffffff;">
+  <tbody>
+    <tr>
+      <td colspan="2" style="border: 1px solid #000000; padding: 6px 10px; text-align: center; font-size: 12pt; font-weight: bold;">
+        Julius Robert Mayer (1814-1878)
+      </td>
+    </tr>
+    <tr>
+      <td style="width: 185px; border: 1px solid #000000; padding: 0; vertical-align: top;">
+        <img src="../media/ch7/image18.jpeg" alt="Julius Robert Mayer" style="width: 185px; height: auto; display: block;" />
+      </td>
+      <td style="border: 1px solid #000000; padding: 8px 12px; vertical-align: middle; font-size: 10pt; line-height: 1.35;">
+        <ul style="margin: 0; padding-left: 20px;">
+          <li style="margin-bottom: 6px; padding-left: 6px; text-align: justify;">
+            Formuló el principio universal de conservación de la energía y unificó fenómenos mecánicos, térmicos, químicos y biológicos bajo este mismo principio general.
+          </li>
+          <li style="margin-bottom: 6px; padding-left: 6px; text-align: justify;">
+            Contribuyó a la formulación del principio de conservación de la energía aportando argumentos teóricos y conceptuales más que realizando experimentos cuantitativos.
+          </li>
+          <li style="margin: 0; padding-left: 6px; text-align: justify;">
+            Propuso que el calor y el trabajo mecánico son manifestaciones diferentes pero equivalentes de una misma magnitud física.
+          </li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td colspan="2" style="border: 1px solid #000000; padding: 8px 15px; font-size: 10pt; line-height: 1.35;">
+        <ul style="margin: 0; padding-left: 22px;">
+          <li style="margin: 0; padding-left: 6px; text-align: justify;">
+            Partió de observaciones fisiológicas y razonamientos físicos cuando advirtió que el calor corporal procede de transformaciones químicas y que existe una equivalencia general entre diferentes formas de energía.
+          </li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td colspan="2" style="border: 1px solid #000000; padding: 6px 12px; font-size: 10pt; word-break: break-all;">
+        Fuente:<a href="https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Julius_Robert_Mayer_von_Friedrich_Berrer_%28portrait%29.jpg/500px-Julius_Robert_Mayer_von_Friedrich_Berrer_%28portrait%29.jpg" style="color: #1a0dab; text-decoration: underline;">https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Julius_Robert_Mayer_von_Friedrich_Berrer_%28portrait%29.jpg/500px-Julius_Robert_Mayer_von_Friedrich_Berrer_%28portrait%29.jpg</a>
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+
+
+
+
 <table style="width: 100%; max-width: 780px; border-collapse: collapse; border: 1.5px solid #000000; font-family: 'Times New Roman', Times, serif; color: #000000; background-color: #ffffff;">
   <tbody>
     <tr>
