@@ -225,7 +225,7 @@ style="width:6.1375in;height:3.425in" />
 src="../media/ch7/image16.png"
 style="width:6.1375in;height:3.42431in" />
 
-<table>
+<table border="1" cellspacing="0" cellpadding="8">
   <thead>
     <tr>
       <th colspan="2" align="center">James Prescott Joule (1818-1889)</th>
@@ -233,8 +233,8 @@ style="width:6.1375in;height:3.42431in" />
   </thead>
   <tbody>
     <tr>
-      <td align="center" valign="middle">
-        <img src="../media/ch7/image17.jpeg" width="127" height="120" alt="James Prescott Joule" />
+      <td width="220" align="center" valign="middle">
+        <img src="../media/ch7/image17.jpeg" width="200" alt="James Prescott Joule" />
       </td>
       <td>
         <ul>
@@ -258,6 +258,7 @@ style="width:6.1375in;height:3.42431in" />
     </tr>
   </tbody>
 </table>
+
 
 
 <table>
