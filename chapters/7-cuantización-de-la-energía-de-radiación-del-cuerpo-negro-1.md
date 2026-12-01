@@ -225,18 +225,19 @@ style="width:6.1375in;height:3.425in" />
 src="../media/ch7/image16.png"
 style="width:6.1375in;height:3.42431in" />
 
-<table border="1" frame="box" rules="all" cellspacing="0" cellpadding="10">
+<table>
   <thead>
     <tr>
-      <th colspan="2" align="center">James Prescott Joule (1818-1889)</th>
+      <th width="230" align="center">Científico</th>
+      <th align="center">James Prescott Joule (1818-1889)</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td width="240" align="center" valign="middle">
+      <td align="center" valign="middle">
         <img src="../media/ch7/image17.jpeg" width="210" alt="James Prescott Joule" />
       </td>
-      <td valign="middle">
+      <td>
         <ul>
           <li>Demostró experimentalmente la equivalencia entre trabajo mecánico y calor: el calor es una forma de energía y existe una equivalencia precisa entre el trabajo mecánico y el calor. Esto sentó las bases de la primera ley de la termodinámica que expresa el principio de conservación de la energía.</li>
           <li>Cuantificó la relación entre trabajo y calor, obteniendo el llamado equivalente mecánico del calor.</li>
@@ -244,7 +245,8 @@ style="width:6.1375in;height:3.42431in" />
       </td>
     </tr>
     <tr>
-      <td colspan="2">
+      <td align="center"><strong>Otros aportes</strong></td>
+      <td>
         <ul>
           <li>Estudió la expansión libre de los gases y mostró que, para un gas ideal, la energía interna depende únicamente de la temperatura y no del volumen (efecto Joule).</li>
           <li>Investigó el calentamiento producido por el paso de corriente eléctrica a través de un conductor y concluyó que el calor generado es proporcional al cuadrado de la corriente, a la resistencia eléctrica al tiempo durante el cual circula la corriente (efecto Joule–Lenz).</li>
@@ -252,8 +254,9 @@ style="width:6.1375in;height:3.42431in" />
       </td>
     </tr>
     <tr>
-      <td colspan="2">
-        Fuente: https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Joule.jpg/330px-Joule.jpg
+      <td align="center"><strong>Fuente</strong></td>
+      <td>
+        <a href="https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Joule.jpg/330px-Joule.jpg">https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Joule.jpg/330px-Joule.jpg</a>
       </td>
     </tr>
   </tbody>
