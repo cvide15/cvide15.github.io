@@ -314,6 +314,52 @@ style="width:6.1375in;height:3.42431in" />
 src="../media/ch7/image19.png"
 style="width:6.1375in;height:3.42431in" />
 
+
+<table style="width: 100%; max-width: 780px; border-collapse: collapse; border: 1.5px solid #000000; font-family: 'Times New Roman', Times, serif; color: #000000; background-color: #ffffff;">
+  <tbody>
+    <tr>
+      <td colspan="2" style="border: 1px solid #000000; padding: 6px 10px; text-align: center; font-size: 20px; font-weight: bold;">
+        Nicolas Léonard Sadi Carnot (1796-1832)
+      </td>
+    </tr>
+    <tr>
+      <td style="width: 1.56111in; border: 1px solid #000000; padding: 0; vertical-align: top;">
+        <img src="../media/ch7/image20.jpeg" alt="Nicolas Léonard Sadi Carnot" style="width: 1.56111in; height: 1.67222in; display: block;" />
+      </td>
+      <td style="border: 1px solid #000000; padding: 8px 12px; vertical-align: middle; font-family: Arial, Helvetica, sans-serif; font-size: 14.5px; line-height: 1.35;">
+        <ul style="margin: 0; padding-left: 20px;">
+          <li style="margin-bottom: 6px; padding-left: 6px; text-align: justify;">
+            Analizó procesos físicos más que tratar de describir cómo ocurren e identificó los límites fundamentales impuestos por las leyes de la naturaleza.
+          </li>
+          <li style="margin-bottom: 6px; padding-left: 6px; text-align: justify;">
+            Estudió la eficiencia de las máquinas térmicas para transformar calor en trabajo mecánico e imaginó una máquina ideal que realiza un ciclo completamente reversible que consta de cuatro procesos: expansión isotérmica a temperatura alta, expansión adiabática, compresión isotérmica a temperatura baja y compresión adiabática (ciclo de Carnot).
+          </li>
+          <li style="margin: 0; padding-left: 6px; text-align: justify;">
+            Introdujo el concepto de reversibilidad al explicar cómo debían operar las máquinas ideales mediante procesos reversibles, es decir, procesos que pueden invertirse sin pérdidas de energía.
+          </li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td colspan="2" style="border: 1px solid #000000; padding: 8px 15px; font-size: 15px; line-height: 1.35;">
+        <ul style="margin: 0; padding-left: 22px;">
+          <li style="margin: 0; padding-left: 6px; text-align: justify;">
+            Pese a haber utilizado la teoría del calórico, sus razonamientos inspiraron a Rudolf Clausius y William Thomson, Lord Kelvin para formular la segunda ley de la termodinámica, la cual establece límites para la conversión de calor en trabajo y conduce al concepto moderno de entropía.
+          </li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td colspan="2" style="border: 1px solid #000000; padding: 6px 12px; font-size: 15px; word-break: break-all;">
+        Fuente: <a href="https://upload.wikimedia.org/wikipedia/commons/8/80/Sadi_Carnot.jpeg" style="color: #1a0dab; text-decoration: underline;">https://upload.wikimedia.org/wikipedia/commons/8/80/Sadi_Carnot.jpeg</a>
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+
+
+
 <table>
 <colgroup>
 <col style="width: 23%" />
@@ -364,6 +410,55 @@ https://upload.wikimedia.org/wikipedia/commons/8/80/Sadi_Carnot.jpeg</td>
 src="../media/ch7/image21.png"
 style="width:6.1375in;height:3.42431in" />
 
+
+<table style="width: 100%; max-width: 780px; border-collapse: collapse; border: 1.5px solid #000000; font-family: 'Times New Roman', Times, serif; color: #000000; background-color: #ffffff;">
+  <tbody>
+    <tr>
+      <td colspan="2" style="border: 1px solid #000000; padding: 6px 10px; text-align: center; font-size: 20px; font-weight: bold;">
+        Rudolf Julius Emanuel Clausius (1822-1888)
+      </td>
+    </tr>
+    <tr>
+      <td style="width: 1.39706in; border: 1px solid #000000; padding: 0; vertical-align: top;">
+        <img src="../media/ch7/image22.jpeg" alt="Rudolf Julius Emanuel Clausius" style="width: 1.39706in; height: 1.35032in; display: block;" />
+      </td>
+      <td style="border: 1px solid #000000; padding: 8px 12px; vertical-align: middle; font-family: Arial, Helvetica, sans-serif; font-size: 14.5px; line-height: 1.35;">
+        <ul style="margin: 0; padding-left: 20px;">
+          <li style="margin-bottom: 6px; padding-left: 6px; text-align: justify;">
+            Enunció una formulación rigurosa de la segunda ley de la Termodinámica e introdujo el concepto de entropía.
+          </li>
+          <li style="margin-bottom: 6px; padding-left: 6px; text-align: justify;">
+            Reformuló las ideas de Carnot acerca de la conservación de la energía con el fin de integrar las máquinas térmicas, la conversión entre calor y trabajo, la conservación de la energía y una descripción coherente de los procesos térmicos.
+          </li>
+          <li style="margin: 0; padding-left: 6px; text-align: justify;">
+            Propuso un enunciado diferente de la segunda ley: el calor no puede pasar espontáneamente de un cuerpo más frío a otro más caliente.
+          </li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td colspan="2" style="border: 1px solid #000000; padding: 8px 15px; font-size: 15px; line-height: 1.35;">
+        <ul style="margin: 0; padding-left: 22px;">
+          <li style="margin-bottom: 6px; padding-left: 6px; text-align: justify;">
+            Contribuyó al desarrollo de la teoría cinética de los gases al formular el concepto de camino libre medio de las moléculas, estudiar el movimiento molecular en los gases, relacionar propiedades microscópicas con variables macroscópicas como presión y temperatura. Preparó el terreno para los trabajos posteriores de Maxwell y Boltzmann.
+          </li>
+          <li style="margin: 0; padding-left: 6px; text-align: justify;">
+            Consolidó matemáticamente la Termodinámica al utilizar un lenguaje preciso para describir procesos reversibles e irreversibles y propició la comprensión de su estructura lógica; estableció relaciones cuantitativas entre calor, trabajo y energía interna.
+          </li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td colspan="2" style="border: 1px solid #000000; padding: 6px 12px; font-size: 15px; word-break: break-all;">
+        Fuente: <a href="https://upload.wikimedia.org/wikipedia/commons/4/40/Clausius.jpg" style="color: #1a0dab; text-decoration: underline;">https://upload.wikimedia.org/wikipedia/commons/4/40/Clausius.jpg</a>
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+
+
+
 <table>
 <colgroup>
 <col style="width: 22%" />
@@ -409,6 +504,50 @@ https://upload.wikimedia.org/wikipedia/commons/4/40/Clausius.jpg</td>
 </tr>
 </tbody>
 </table>
+
+
+<table style="width: 100%; max-width: 780px; border-collapse: collapse; border: 1.5px solid #000000; font-family: 'Times New Roman', Times, serif; color: #000000; background-color: #ffffff;">
+  <tbody>
+    <tr>
+      <td colspan="2" style="border: 1px solid #000000; padding: 6px 10px; text-align: center; font-size: 20px; font-weight: bold;">
+        William Thomson, Primer Barón Kelvin (1824-1907)
+      </td>
+    </tr>
+    <tr>
+      <td style="width: 1.33889in; border: 1px solid #000000; padding: 0; vertical-align: top;">
+        <img src="../media/ch7/image23.jpeg" alt="William Thomson, Primer Barón Kelvin" style="width: 1.33889in; height: 1.25417in; display: block;" />
+      </td>
+      <td style="border: 1px solid #000000; padding: 8px 12px; vertical-align: middle; font-family: Arial, Helvetica, sans-serif; font-size: 14.5px; line-height: 1.35;">
+        <ul style="margin: 0; padding-left: 20px;">
+          <li style="margin-bottom: 6px; padding-left: 6px; text-align: justify;">
+            Desarrolló una Termodinámica como teoría con fundamentos matemáticos sólidos para integrar el principio de conservación de la energía, la teoría de las máquinas térmicas, los resultados experimentales de Joule y las ideas de Carnot sobre procesos reversibles.
+          </li>
+          <li style="margin: 0; padding-left: 6px; text-align: justify;">
+            Reformuló la segunda ley de la termodinámica para establecer un límite fundamental a la eficiencia de las máquinas térmicas y demostró que ninguna máquina que opere en un ciclo puede convertir todo el calor en trabajo útil.
+          </li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td colspan="2" style="border: 1px solid #000000; padding: 8px 15px; font-size: 15px; line-height: 1.35;">
+        <ul style="margin: 0; padding-left: 22px;">
+          <li style="margin: 0; padding-left: 6px; text-align: justify;">
+            Colaboró con Joule en el estudio de la expansión de los gases y juntos descubrieron el ahora denominado efecto Joule–Thomson: la temperatura de un gas real cambia cuando se expande a través de una válvula, un tapón poroso o una pequeña abertura, sin intercambiar calor con el entorno y sin realizar trabajo mecánico externo. Esto constituye el proceso de expansión por estrangulamiento (throttling process).
+          </li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td colspan="2" style="border: 1px solid #000000; padding: 6px 12px; font-size: 15px; word-break: break-all;">
+        Fuente:<br />
+        <a href="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Lord_Kelvin_photograph.jpg/500px-Lord_Kelvin_photograph.jpg" style="color: #1a0dab; text-decoration: underline;">https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Lord_Kelvin_photograph.jpg/500px-Lord_Kelvin_photograph.jpg</a>
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+
+
 
 <table>
 <colgroup>
@@ -456,6 +595,56 @@ https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Lord_Kelvin_photograph
 </tr>
 </tbody>
 </table>
+
+
+<table style="width: 100%; max-width: 780px; border-collapse: collapse; border: 1.5px solid #000000; font-family: 'Times New Roman', Times, serif; color: #000000; background-color: #ffffff;">
+  <tbody>
+    <tr>
+      <td colspan="2" style="border: 1px solid #000000; padding: 6px 10px; text-align: center; font-size: 20px; font-weight: bold;">
+        Hermann Ludwig Ferdinand von Helmholtz (1821 - 1894)
+      </td>
+    </tr>
+    <tr>
+      <td style="width: 1.2598in; border: 1px solid #000000; padding: 0; vertical-align: top;">
+        <img src="../media/ch7/image24.jpeg" alt="Hermann Ludwig Ferdinand von Helmholtz" style="width: 1.2598in; height: 1.24444in; display: block;" />
+      </td>
+      <td style="border: 1px solid #000000; padding: 8px 12px; vertical-align: middle; font-family: Arial, Helvetica, sans-serif; font-size: 14.5px; line-height: 1.35;">
+        <ul style="margin: 0; padding-left: 20px;">
+          <li style="margin-bottom: 6px; padding-left: 6px; text-align: justify;">
+            Desarrolló una visión unificada de los fenómenos físicos, químicos y biológicos y mostró que procesos aparentemente distintos podían interpretarse como transformaciones de la misma magnitud física: la energía.
+          </li>
+          <li style="margin: 0; padding-left: 6px; text-align: justify;">
+            Propuso una formulación general del principio de conservación de la energía insistiendo en la idea de que la energía no se crea ni se destruye, únicamente se transforma de una forma en otra.
+          </li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td colspan="2" style="border: 1px solid #000000; padding: 8px 15px; font-size: 15px; line-height: 1.35;">
+        <ul style="margin: 0; padding-left: 22px;">
+          <li style="margin-bottom: 6px; padding-left: 6px; text-align: justify;">
+            Proporcionó una base conceptual sólida para interpretar la primera ley de la Termodinámica como una manifestación particular de un principio universal.
+          </li>
+          <li style="margin-bottom: 6px; padding-left: 6px; text-align: justify;">
+            Introdujo una perspectiva energética en la fisiología al demostrar que los procesos biológicos obedecen los mismos principios físicos que los sistemas inanimados, que el metabolismo implica transformaciones de energía química y que el calor producido por los organismos puede analizarse mediante las leyes de la física. Además, rechazo del vitalismo en fisiología.
+          </li>
+          <li style="margin: 0; padding-left: 6px; text-align: justify;">
+            Introdujo la función termodinámica conocida como energía libre de Helmholtz <em>F = U &minus; TS</em>, donde <em>U</em> es la energía interna, <em>T</em> es la temperatura absoluta y <em>S</em> es la entropía. En sistemas que evolucionan a temperatura y volumen constantes una disminución de <em>F</em> indica una evolución espontánea y el mínimo de <em>F</em> corresponde al equilibrio termodinámico.
+          </li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td colspan="2" style="border: 1px solid #000000; padding: 6px 12px; font-size: 15px; word-break: break-all;">
+        Fuente: <a href="https://upload.wikimedia.org/wikipedia/commons/c/c7/Hermann_von_Helmholtz.jpg" style="color: #1a0dab; text-decoration: underline;">https://upload.wikimedia.org/wikipedia/commons/c/c7/Hermann_von_Helmholtz.jpg</a>
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+
+
+
 
 <table>
 <colgroup>
@@ -514,6 +703,56 @@ https://upload.wikimedia.org/wikipedia/commons/c/c7/Hermann_von_Helmholtz.jpg</t
 </tbody>
 </table>
 
+
+<table style="width: 100%; max-width: 780px; border-collapse: collapse; border: 1.5px solid #000000; font-family: 'Times New Roman', Times, serif; color: #000000; background-color: #ffffff;">
+  <tbody>
+    <tr>
+      <td colspan="2" style="border: 1px solid #000000; padding: 6px 10px; text-align: center; font-size: 20px; font-weight: bold;">
+        Walther Hermann Nernst Görbitz (1864 - 1941)
+      </td>
+    </tr>
+    <tr>
+      <td style="width: 1.48333in; border: 1px solid #000000; padding: 0; vertical-align: top;">
+        <img src="../media/ch7/image25.jpeg" alt="Walther Hermann Nernst Görbitz" style="width: 1.48333in; height: 1.48333in; display: block;" />
+      </td>
+      <td style="border: 1px solid #000000; padding: 8px 12px; vertical-align: middle; font-family: Arial, Helvetica, sans-serif; font-size: 14.5px; line-height: 1.35;">
+        <ul style="margin: 0; padding-left: 20px;">
+          <li style="margin-bottom: 6px; padding-left: 6px; text-align: justify;">
+            Formul&oacute; la tercera ley de la Termodin&aacute;mica que permite definir una referencia absoluta para la entrop&iacute;a y plantea l&iacute;mites para los procesos de enfriamiento.
+          </li>
+          <li style="margin-bottom: 6px; padding-left: 6px; text-align: justify;">
+            Desarroll&oacute; la termodin&aacute;mica qu&iacute;mica para estudiar, por ejemplo, la direcci&oacute;n espont&aacute;nea de las reacciones qu&iacute;micas, las condiciones del equilibrio qu&iacute;mico y las transformaciones energ&eacute;ticas en sistemas qu&iacute;micos.
+          </li>
+          <li style="margin: 0; padding-left: 6px; text-align: justify;">
+            Calcul&oacute; entrop&iacute;as absolutas de sustancias mediante mediciones experimentales de sus capacidades calor&iacute;ficas y de las transiciones de fase.
+          </li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td colspan="2" style="border: 1px solid #000000; padding: 8px 15px; font-size: 15px; line-height: 1.35;">
+        <ul style="margin: 0; padding-left: 22px;">
+          <li style="margin-bottom: 6px; padding-left: 6px; text-align: justify;">
+            Formul&oacute; una ecuaci&oacute;n que lleva su nombre para relacionar el potencial el&eacute;ctrico de una celda con la concentraci&oacute;n de las especies qu&iacute;micas involucradas.
+          </li>
+          <li style="margin-bottom: 6px; padding-left: 6px; text-align: justify;">
+            Estableci&oacute; relaciones entre conceptos tales como energ&iacute;a libre, temperatura, equilibrio qu&iacute;mico, potencial el&eacute;ctrico y espontaneidad de las reacciones qu&iacute;micas.
+          </li>
+          <li style="margin: 0; padding-left: 6px; text-align: justify;">
+            Impuls&oacute; el estudio de la criogenia y de la f&iacute;sica del estado s&oacute;lido.
+          </li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td colspan="2" style="border: 1px solid #000000; padding: 6px 12px; font-size: 15px; word-break: break-all;">
+        Fuente: <a href="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Walther_Nernst_1900s.jpg/500px-Walther_Nernst_1900s.jpg" style="color: #1a0dab; text-decoration: underline;">https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Walther_Nernst_1900s.jpg/500px-Walther_Nernst_1900s.jpg</a>
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+
 <table>
 <colgroup>
 <col style="width: 24%" />
@@ -565,6 +804,42 @@ https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Walther_Nernst_1900s.j
 src="../media/ch7/image26.png"
 style="width:6.1375in;height:3.42431in" />
 
+
+<table style="width: 100%; max-width: 780px; border-collapse: collapse; border: 1.5px solid #000000; font-family: 'Times New Roman', Times, serif; color: #000000; background-color: #ffffff;">
+  <tbody>
+    <tr>
+      <td colspan="2" style="border: 1px solid #000000; padding: 6px 10px; text-align: center; font-size: 20px; font-weight: bold;">
+        William Francis Giauque (1895 – 1982)
+      </td>
+    </tr>
+    <tr>
+      <td style="width: 1.49306in; border: 1px solid #000000; padding: 0; vertical-align: top;">
+        <img src="../media/ch7/image27.jpeg" alt="William Francis Giauque" style="width: 1.49306in; height: 1.61617in; display: block;" />
+      </td>
+      <td style="border: 1px solid #000000; padding: 8px 12px; vertical-align: middle; font-family: Arial, Helvetica, sans-serif; font-size: 14.5px; line-height: 1.35;">
+        <ul style="margin: 0; padding-left: 20px;">
+          <li style="margin-bottom: 6px; padding-left: 6px; text-align: justify;">
+            Desarrolló de la termodinámica de bajas temperaturas y contribuyó a la verificación experimental de la tercera ley de la Termodinámica realizando mediciones calorimétricas extremadamente precisas.
+          </li>
+          <li style="margin-bottom: 6px; padding-left: 6px; text-align: justify;">
+            Calculó entropías absolutas de numerosas sustancias a partir de mediciones de capacidades caloríficas, cambios de fase, transiciones cristalinas y propiedades térmicas a muy bajas temperaturas.
+          </li>
+          <li style="margin: 0; padding-left: 6px; text-align: justify;">
+            Fortaleció la conexión entre la Termodinámica clásica, la mecánica estadística y la estructura molecular de la materia.
+          </li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td colspan="2" style="border: 1px solid #000000; padding: 6px 12px; font-size: 15px; word-break: break-all;">
+        Fuente: <a href="https://upload.wikimedia.org/wikipedia/en/2/20/William_Giauque_Nobel.jpg" style="color: #1a0dab; text-decoration: underline;">https://upload.wikimedia.org/wikipedia/en/2/20/William_Giauque_Nobel.jpg</a>
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+
+
 <table>
 <colgroup>
 <col style="width: 24%" />
@@ -603,6 +878,52 @@ https://upload.wikimedia.org/wikipedia/en/2/20/William_Giauque_Nobel.jpg</td>
 <img
 src="../media/ch7/image28.png"
 style="width:6.1375in;height:3.42431in" />
+
+
+<table style="width: 100%; max-width: 780px; border-collapse: collapse; border: 1.5px solid #000000; font-family: 'Times New Roman', Times, serif; color: #000000; background-color: #ffffff;">
+  <tbody>
+    <tr>
+      <td colspan="2" style="border: 1px solid #000000; padding: 6px 10px; text-align: center; font-size: 20px; font-weight: bold;">
+        Lars Onsager (1903 - 1976)
+      </td>
+    </tr>
+    <tr>
+      <td style="width: 1.55in; border: 1px solid #000000; padding: 0; vertical-align: top;">
+        <img src="../media/ch7/image29.jpeg" alt="Lars Onsager" style="width: 1.55in; height: 1.48333in; display: block;" />
+      </td>
+      <td style="border: 1px solid #000000; padding: 8px 12px; vertical-align: middle; font-family: Arial, Helvetica, sans-serif; font-size: 14.5px; line-height: 1.35;">
+        <ul style="margin: 0; padding-left: 20px;">
+          <li style="margin-bottom: 6px; padding-left: 6px; text-align: justify;">
+            Desarrolló la Termodinámica de los procesos irreversibles o Termodinámica fuera del equilibrio para estudiar procesos en los que existen gradientes de temperatura, concentración o carga eléctrica que producen flujos continuos.
+          </li>
+          <li style="margin: 0; padding-left: 6px; text-align: justify;">
+            Descubrió las relaciones de reciprocidad que llevan su nombre las cuales indican que distintos procesos de transporte (calor, materia, carga eléctrica, etc.) pueden influirse mutuamente de manera simétrica, implicando que para sistemas que están suficientemente cercanos del equilibrio, las relaciones entre flujos y fuerzas son lineales.
+          </li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td colspan="2" style="border: 1px solid #000000; padding: 8px 15px; font-size: 15px; line-height: 1.35;">
+        <ul style="margin: 0; padding-left: 22px;">
+          <li style="margin-bottom: 6px; padding-left: 6px; text-align: justify;">
+            Demostró que las leyes macroscópicas de la Termodinámica irreversible pueden derivarse de principios microscópicos relacionados con la reversibilidad de las ecuaciones del movimiento y con las fluctuaciones estadísticas. Esto fortaleció el vínculo entre las leyes macroscópicas de la Termodinámica y la dinámica microscópica de las partículas.
+          </li>
+          <li style="margin: 0; padding-left: 6px; text-align: justify;">
+            Obtuvo una solución exacta para el Modelo de Ising bidimensional sin campo magnético externo que le permitió comprender las transiciones de fase, explicar matemáticamente el comportamiento crítico de ciertos materiales y abrir nuevas líneas de investigación sobre fenómenos colectivos y sistemas complejos.
+          </li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td colspan="2" style="border: 1px solid #000000; padding: 6px 12px; font-size: 15px; word-break: break-all;">
+        Fuente: <a href="https://upload.wikimedia.org/wikipedia/en/f/f9/Lars_Onsager2.jpg" style="color: #1a0dab; text-decoration: underline;">https://upload.wikimedia.org/wikipedia/en/f/f9/Lars_Onsager2.jpg</a>
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+
+
 
 <table>
 <colgroup>
@@ -654,6 +975,56 @@ https://upload.wikimedia.org/wikipedia/en/f/f9/Lars_Onsager2.jpg</td>
 </tr>
 </tbody>
 </table>
+
+
+<table style="width: 100%; max-width: 780px; border-collapse: collapse; border: 1.5px solid #000000; font-family: 'Times New Roman', Times, serif; color: #000000; background-color: #ffffff;">
+  <tbody>
+    <tr>
+      <td colspan="2" style="border: 1px solid #000000; padding: 6px 10px; text-align: center; font-size: 20px; font-weight: bold;">
+        Ilya Romanovich Prigogine (1917-2003)
+      </td>
+    </tr>
+    <tr>
+      <td style="width: 1.55014in; border: 1px solid #000000; padding: 0; vertical-align: top;">
+        <img src="../media/ch7/image30.png" alt="Ilya Romanovich Prigogine" style="width: 1.55014in; height: 1.63348in; display: block;" />
+      </td>
+      <td style="border: 1px solid #000000; padding: 8px 12px; vertical-align: middle; font-family: Arial, Helvetica, sans-serif; font-size: 14.5px; line-height: 1.35;">
+        <ul style="margin: 0; padding-left: 20px;">
+          <li style="margin-bottom: 6px; padding-left: 6px; text-align: justify;">
+            Desarrolló un marco teórico para explicar cómo pueden surgir orden, organización y nuevas estructuras en sistemas alejados del equilibrio sometidos a flujos continuos de materia y energía. Demostró que los sistemas abiertos y alejados del equilibrio pueden evolucionar espontáneamente hacia formas más complejas de organización.
+          </li>
+          <li style="margin: 0; padding-left: 6px; text-align: justify;">
+            Introdujo el concepto de estructura disipativa como sistema organizado que permanece lejos del equilibrio, intercambia continuamente energía y materia con su entorno, mantiene su organización gracias precisamente a esos intercambios y produce entropía mientras conserva un elevado grado de orden interno.
+          </li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td colspan="2" style="border: 1px solid #000000; padding: 8px 15px; font-size: 15px; line-height: 1.35;">
+        <ul style="margin: 0; padding-left: 22px;">
+          <li style="margin-bottom: 6px; padding-left: 6px; text-align: justify;">
+            Demostró que sistemas abiertos pueden desarrollar espontáneamente patrones organizados mediante procesos de autoorganización que se presentan cuando el sistema recibe continuamente energía desde el exterior y en consecuencia se amplifican pequeñas fluctuaciones, aparecen nuevos estados estables, pueden surgir patrones espaciales o temporales complejos y el sistema puede evolucionar hacia formas de organización inexistentes en el equilibrio.
+          </li>
+          <li style="margin-bottom: 6px; padding-left: 6px; text-align: justify;">
+            Aportó a la comprensión del significado físico del tiempo una perspectiva según la cual la irreversibilidad no es simplemente una consecuencia de nuestra ignorancia microscópica, sino que constituye una característica fundamental de muchos procesos naturales de manera que la "flecha del tiempo" desempeña un papel creativo en la evolución de sistemas complejos.
+          </li>
+          <li style="margin-bottom: 6px; padding-left: 6px; text-align: justify;">
+            Desarrolló una formulación rigurosa de la producción de entropía para sistemas abiertos y procesos irreversibles mostrando que los sistemas pueden exportar entropía hacia el entorno, que el orden interno puede mantenerse gracias al intercambio continuo con el exterior y que el aumento global de la entropía del universo sigue siendo compatible con la aparición local de estructuras altamente organizadas.
+          </li>
+          <li style="margin: 0; padding-left: 6px; text-align: justify;">
+            Amplió las ideas de Onsager y trabajó en sistemas muy alejados del equilibrio, relaciones no lineales, inestabilidades, bifurcaciones y formación espontánea de nuevas estructuras.
+          </li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td colspan="2" style="border: 1px solid #000000; padding: 6px 12px; font-size: 15px; word-break: break-all;">
+        Fuente: <a href="https://upload.wikimedia.org/wikipedia/commons/7/7b/Ilya_Prigogine_1977c.jpg" style="color: #1a0dab; text-decoration: underline;">https://upload.wikimedia.org/wikipedia/commons/7/7b/Ilya_Prigogine_1977c.jpg</a>
+      </td>
+    </tr>
+  </tbody>
+</table>
+
 
 <table>
 <colgroup>
