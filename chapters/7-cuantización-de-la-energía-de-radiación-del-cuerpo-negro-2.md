@@ -426,7 +426,7 @@ cinco físicos antes considerados.
   <tbody>
     <tr>
       <td colspan="3" style="border: 1px solid black; padding: 6px; text-align: center; vertical-align: middle; color: black;">
-        <strong>Tabla 7.2. Contribuciones al desarrollo de la mecánica cuántica</strong>[cite: 2]
+        <strong>Tabla 7.2. Contribuciones al desarrollo de la mecánica cuántica</strong>
       </td>
     </tr>
     <tr>
@@ -448,7 +448,7 @@ cinco físicos antes considerados.
         Cuantización de la energía
       </td>
       <td style="border: 1px solid black; padding: 6px; text-align: left; vertical-align: middle;">
-        La energía se intercambia en cuantos cuyas energías son discretas.[cite: 2]
+        La energía se intercambia en cuantos cuyas energías son discretas.
       </td>
     </tr>
     <tr>
