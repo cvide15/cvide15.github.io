@@ -283,6 +283,83 @@ La siguiente Tabla 7.1 presenta algunas de las diferencias que pueden
 señalarse entre dos maneras de ver la física: el paradigma clásico
 tradicional y el cuántico incipiente.
 
+<table style="width: 100%; border-collapse: collapse; border: 1px solid black;">
+  <tbody>
+    <tr>
+      <td colspan="3" style="border: 1px solid black; padding: 6px; text-align: center; vertical-align: middle; color: black;">
+        <strong>Tabla 7.1. Diferencias de paradigmas en relación con la cuantización de la energía</strong>
+      </td>
+    </tr>
+    <tr>
+      <td style="width: 26%; border: 1px solid black; padding: 6px; text-align: center; vertical-align: middle;">
+        Aspecto
+      </td>
+      <td style="width: 38%; border: 1px solid black; padding: 6px; text-align: center; vertical-align: middle;">
+        Paradigma clásico tradicional
+      </td>
+      <td style="width: 36%; border: 1px solid black; padding: 6px; text-align: center; vertical-align: middle;">
+        Paradigma cuántico incipiente
+      </td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid black; padding: 6px; text-align: center; vertical-align: middle;">
+        Naturaleza de la energía
+      </td>
+      <td style="border: 1px solid black; padding: 6px; text-align: left; vertical-align: middle;">
+        Continua
+      </td>
+      <td style="border: 1px solid black; padding: 6px; text-align: left; vertical-align: middle;">
+        Discreta (cuantizada)
+      </td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid black; padding: 6px; text-align: center; vertical-align: middle;">
+        Explicación de la radiación
+      </td>
+      <td style="border: 1px solid black; padding: 6px; text-align: left; vertical-align: middle;">
+        Ondulatoria clásica
+      </td>
+      <td style="border: 1px solid black; padding: 6px; text-align: left; vertical-align: middle;">
+        Cuantos de energía (fotones)
+      </td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid black; padding: 6px; text-align: center; vertical-align: middle;">
+        Métodos
+      </td>
+      <td style="border: 1px solid black; padding: 6px; text-align: left; vertical-align: middle;">
+        Mecánica y Electromagnetismo
+      </td>
+      <td style="border: 1px solid black; padding: 6px; text-align: left; vertical-align: middle;">
+        Estadística y cuantización
+      </td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid black; padding: 6px; text-align: center; vertical-align: middle;">
+        Problemas fundamentales
+      </td>
+      <td style="border: 1px solid black; padding: 6px; text-align: left; vertical-align: middle;">
+        Continuidad y determinismo
+      </td>
+      <td style="border: 1px solid black; padding: 6px; text-align: left; vertical-align: middle;">
+        Estructura atómica y procesos cuánticos
+      </td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid black; padding: 6px; text-align: center; vertical-align: middle;">
+        Conceptos básicos
+      </td>
+      <td style="border: 1px solid black; padding: 6px; text-align: left; vertical-align: middle;">
+        Variables continuas
+      </td>
+      <td style="border: 1px solid black; padding: 6px; text-align: left; vertical-align: middle;">
+        Cuantos y niveles de energía
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+
 | **Tabla 7.1. Diferencias de paradigmas en relación con la cuantización de la energía** |                               |                                         |
 |----------------------------------------------------------------------------------------|-------------------------------|-----------------------------------------|
 | Aspecto                                                                                | Paradigma clásico tradicional | Paradigma cuántico incipiente           |
