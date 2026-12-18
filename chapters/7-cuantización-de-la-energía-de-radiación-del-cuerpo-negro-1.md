@@ -357,55 +357,6 @@ style="width:6.1375in;height:3.42431in" />
   </tbody>
 </table>
 
-
-
-
-<table>
-<colgroup>
-<col style="width: 23%" />
-<col style="width: 76%" />
-</colgroup>
-<thead>
-<tr class="header">
-<th colspan="2">Nicolas Léonard Sadi Carnot (1796-1832)</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td><img
-src="../media/ch7/image20.jpeg"
-style="width:1.56111in;height:1.67222in" /></td>
-<td><ul>
-<li><p>Analizó procesos físicos más que tratar de describir cómo ocurren
-e identificó los límites fundamentales impuestos por las leyes de la
-naturaleza.</p></li>
-<li><p>Estudió la eficiencia de las máquinas térmicas para transformar
-calor en trabajo mecánico e imaginó una máquina ideal que realiza un
-ciclo completamente reversible que consta de cuatro procesos: expansión
-isotérmica a temperatura alta, expansión adiabática, compresión
-isotérmica a temperatura baja y compresión adiabática (ciclo de
-Carnot).</p></li>
-<li><p>Introdujo el concepto de reversibilidad al explicar cómo debían
-operar las máquinas ideales mediante procesos reversibles, es decir,
-procesos que pueden invertirse sin pérdidas de energía.</p></li>
-</ul></td>
-</tr>
-<tr class="even">
-<td colspan="2"><ul>
-<li><p>Pese a haber utilizado la teoría del calórico, sus razonamientos
-inspiraron a Rudolf Clausius y William Thomson, Lord Kelvin para
-formular la segunda ley de la termodinámica, la cual establece límites
-para la conversión de calor en trabajo y conduce al concepto moderno de
-entropía.</p></li>
-</ul></td>
-</tr>
-<tr class="odd">
-<td colspan="2">Fuente:
-https://upload.wikimedia.org/wikipedia/commons/8/80/Sadi_Carnot.jpeg</td>
-</tr>
-</tbody>
-</table>
-
 <img
 src="../media/ch7/image21.png"
 style="width:6.1375in;height:3.42431in" />
@@ -456,56 +407,6 @@ style="width:6.1375in;height:3.42431in" />
   </tbody>
 </table>
 
-
-
-
-<table>
-<colgroup>
-<col style="width: 22%" />
-<col style="width: 77%" />
-</colgroup>
-<thead>
-<tr class="header">
-<th colspan="2">Rudolf Julius Emanuel Clausius (1822-1888)</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td><img
-src="../media/ch7/image22.jpeg"
-style="width:1.39706in;height:1.35032in" /></td>
-<td><ul>
-<li><p>Enunció una formulación rigurosa de la segunda ley de la
-Termodinámica e introdujo el concepto de entropía.</p></li>
-<li><p>Reformuló las ideas de Carnot acerca de la conservación de la
-energía con el fin de integrar las máquinas térmicas, la conversión
-entre calor y trabajo, la conservación de la energía y una descripción
-coherente de los procesos térmicos.</p></li>
-<li><p>Propuso un enunciado diferente de la segunda ley: el calor no
-puede pasar espontáneamente de un cuerpo frío a otro caliente.</p></li>
-</ul></td>
-</tr>
-<tr class="even">
-<td colspan="2"><ul>
-<li><p>Contribuyó al desarrollo de la teoría cinética de los gases al
-formular el concepto de camino libre medio de las moléculas, estudiar el
-movimiento molecular en los gases y relacionar propiedades microscópicas
-con variables macroscópicas como presión y temperatura. Preparó el
-terreno para los trabajos posteriores de Maxwell y Boltzmann.</p></li>
-<li><p>Consolidó matemáticamente la Termodinámica al utilizar un
-lenguaje preciso para describir procesos reversibles e irreversibles y
-propició la comprensión de su estructura lógica; estableció relaciones
-cuantitativas entre calor, trabajo y energía interna.</p></li>
-</ul></td>
-</tr>
-<tr class="odd">
-<td colspan="2">Fuente:
-https://upload.wikimedia.org/wikipedia/commons/4/40/Clausius.jpg</td>
-</tr>
-</tbody>
-</table>
-
-
 <table style="width: 100%; max-width: 780px; border-collapse: collapse; border: 1.5px solid #000000; font-family: 'Times New Roman', Times, serif; color: #000000; background-color: #ffffff;">
   <tbody>
     <tr>
@@ -545,57 +446,6 @@ https://upload.wikimedia.org/wikipedia/commons/4/40/Clausius.jpg</td>
     </tr>
   </tbody>
 </table>
-
-
-
-
-<table>
-<colgroup>
-<col style="width: 21%" />
-<col style="width: 78%" />
-</colgroup>
-<thead>
-<tr class="header">
-<th colspan="2">William Thomson, Primer Barón Kelvin (1824-1907)</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td><img
-src="../media/ch7/image23.jpeg"
-style="width:1.33889in;height:1.25417in" /></td>
-<td><ul>
-<li><p>Desarrolló una Termodinámica como teoría con fundamentos
-matemáticos sólidos para integrar el principio de conservación de la
-energía, la teoría de las máquinas térmicas, los resultados
-experimentales de Joule y las ideas de Carnot sobre procesos
-reversibles.</p></li>
-</ul>
-<ul>
-<li><p>Reformuló la segunda ley de la termodinámica para establecer un
-límite fundamental a la eficiencia de las máquinas térmicas y demostró
-que ninguna máquina que opere en un ciclo puede convertir todo el calor
-en trabajo útil.</p></li>
-</ul></td>
-</tr>
-<tr class="even">
-<td colspan="2"><ul>
-<li><p>Colaboró con Joule en el estudio de la expansión de los gases y
-juntos descubrieron el ahora denominado efecto Joule–Thomson: la
-temperatura de un gas real cambia cuando se expande a través de una
-válvula, un tapón poroso o una pequeña abertura, sin intercambiar calor
-con el entorno y sin realizar trabajo mecánico externo. Esto constituye
-el proceso de expansión por estrangulamiento
-<strong>(</strong><em>throttling process</em>).</p></li>
-</ul></td>
-</tr>
-<tr class="odd">
-<td colspan="2">Fuente:
-https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Lord_Kelvin_photograph.jpg/500px-Lord_Kelvin_photograph.jpg</td>
-</tr>
-</tbody>
-</table>
-
 
 <table style="width: 100%; max-width: 780px; border-collapse: collapse; border: 1.5px solid #000000; font-family: 'Times New Roman', Times, serif; color: #000000; background-color: #ffffff;">
   <tbody>
@@ -641,68 +491,6 @@ https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Lord_Kelvin_photograph
     </tr>
   </tbody>
 </table>
-
-
-
-
-
-<table>
-<colgroup>
-<col style="width: 22%" />
-<col style="width: 77%" />
-</colgroup>
-<thead>
-<tr class="header">
-<th colspan="2">Hermann Ludwig Ferdinand von Helmholtz (1821 -
-1894)</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td><img
-src="../media/ch7/image24.jpeg"
-style="width:1.2598in;height:1.24444in" /></td>
-<td><ul>
-<li><p>Desarrolló una visión unificada de los fenómenos físicos,
-químicos y biológicos y mostró que procesos aparentemente distintos
-podían interpretarse como transformaciones de la misma magnitud física:
-la energía.</p></li>
-<li><p>Propuso una formulación general del principio de conservación de
-la energía insistiendo en la idea de que la energía no se crea ni se
-destruye, únicamente cambia de una forma a otra.</p></li>
-</ul></td>
-</tr>
-<tr class="even">
-<td colspan="2"><ul>
-<li><p>Proporcionó una base conceptual sólida para interpretar la
-primera ley de la Termodinámica como una manifestación particular de un
-principio universal.</p></li>
-<li><p>Introdujo una perspectiva energética en la fisiología al
-demostrar que los procesos biológicos obedecen los mismos principios
-físicos que los sistemas inanimados, que el metabolismo implica
-transformaciones de energía química y que el calor producido por los
-organismos puede analizarse mediante las leyes de la física. Además,
-rechazó el vitalismo en fisiología.</p></li>
-<li><p>Introdujo la función termodinámica conocida como energía libre de
-Helmholtz<span
-class="math inline"> <em>F</em> = <em>U</em> − <em>T</em><em>S</em>,</span>
-donde <span class="math inline"><em>U</em> </span>es la energía interna,
-<span class="math inline"><em>T</em> </span>es la temperatura absoluta y
-<span class="math inline"><em>S</em> </span>es la entropía. En sistemas
-que evolucionan a temperatura y volumen constantes una disminución de
-<span class="math inline"><em>F</em> </span>indica una evolución
-espontánea y el mínimo de <span
-class="math inline"><em>F</em> </span>corresponde al equilibrio
-termodinámico.</p></li>
-</ul></td>
-</tr>
-<tr class="odd">
-<td colspan="2">Fuente:
-https://upload.wikimedia.org/wikipedia/commons/c/c7/Hermann_von_Helmholtz.jpg</td>
-</tr>
-</tbody>
-</table>
-
 
 <table style="width: 100%; max-width: 780px; border-collapse: collapse; border: 1.5px solid #000000; font-family: 'Times New Roman', Times, serif; color: #000000; background-color: #ffffff;">
   <tbody>
@@ -752,54 +540,6 @@ https://upload.wikimedia.org/wikipedia/commons/c/c7/Hermann_von_Helmholtz.jpg</t
   </tbody>
 </table>
 
-
-<table>
-<colgroup>
-<col style="width: 24%" />
-<col style="width: 75%" />
-</colgroup>
-<thead>
-<tr class="header">
-<th colspan="2">Walther Hermann Nernst Görbitz (1864 - 1941)</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td><img
-src="../media/ch7/image25.jpeg"
-style="width:1.48333in;height:1.48333in" /></td>
-<td><ul>
-<li><p>Formuló la tercera ley de la Termodinámica que permite definir
-una referencia absoluta para la entropía y plantea límites para los
-procesos de enfriamiento.</p></li>
-<li><p>Desarrolló la termodinámica química para estudiar, por ejemplo,
-la dirección espontánea de las reacciones químicas, las condiciones del
-equilibrio químico y las transformaciones energéticas en sistemas
-químicos.</p></li>
-<li><p>Calculó entropías absolutas de sustancias mediante mediciones
-experimentales de sus capacidades caloríficas y de las transiciones de
-fase.</p></li>
-</ul></td>
-</tr>
-<tr class="even">
-<td colspan="2"><ul>
-<li><p>Formuló una ecuación que lleva su nombre para relacionar el
-potencial eléctrico de una celda con la concentración de las especies
-químicas involucradas.</p></li>
-<li><p>Estableció relaciones entre conceptos tales como energía libre,
-temperatura, equilibrio químico, potencial eléctrico y espontaneidad de
-las reacciones químicas.</p></li>
-<li><p>Impulsó el estudio de la criogenia y de la física del estado
-sólido.</p></li>
-</ul></td>
-</tr>
-<tr class="odd">
-<td colspan="2">Fuente:
-https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Walther_Nernst_1900s.jpg/500px-Walther_Nernst_1900s.jpg</td>
-</tr>
-</tbody>
-</table>
-
 <img
 src="../media/ch7/image26.png"
 style="width:6.1375in;height:3.42431in" />
@@ -836,43 +576,6 @@ style="width:6.1375in;height:3.42431in" />
       </td>
     </tr>
   </tbody>
-</table>
-
-
-
-<table>
-<colgroup>
-<col style="width: 24%" />
-<col style="width: 75%" />
-</colgroup>
-<thead>
-<tr class="header">
-<th colspan="2"><a
-href="https://www.nobelprize.org/prizes/chemistry/1949/giauque/facts/">William
-Francis Giauque</a> (1895 – 1982)</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td><img
-src="../media/ch7/image27.jpeg"
-style="width:1.49306in;height:1.61617in" /></td>
-<td><ul>
-<li><p>Desarrolló la termodinámica de bajas temperaturas y contribuyó a
-la verificación experimental de la tercera ley de la Termodinámica
-realizando mediciones calorimétricas extremadamente precisas.</p></li>
-<li><p>Calculó entropías absolutas de numerosas sustancias a partir de
-mediciones de capacidades caloríficas, cambios de fase, transiciones
-cristalinas y propiedades térmicas a muy bajas temperaturas.</p></li>
-<li><p>Fortaleció la conexión entre la Termodinámica clásica, la
-mecánica estadística y la estructura molecular de la materia.</p></li>
-</ul></td>
-</tr>
-<tr class="even">
-<td colspan="2">Fuente:
-https://upload.wikimedia.org/wikipedia/en/2/20/William_Giauque_Nobel.jpg</td>
-</tr>
-</tbody>
 </table>
 
 <img
@@ -922,61 +625,6 @@ style="width:6.1375in;height:3.42431in" />
   </tbody>
 </table>
 
-
-
-
-<table>
-<colgroup>
-<col style="width: 25%" />
-<col style="width: 74%" />
-</colgroup>
-<thead>
-<tr class="header">
-<th colspan="2"><a
-href="https://www.nobelprize.org/prizes/chemistry/1968/onsager/facts/">Lars
-Onsager</a> (1903- 1976)</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td><img
-src="../media/ch7/image29.jpeg"
-style="width:1.55in;height:1.48333in" /></td>
-<td><ul>
-<li><p>Desarrolló la Termodinámica de los procesos irreversibles o
-Termodinámica fuera del equilibrio para estudiar procesos en los que
-existen gradientes de temperatura, concentración o carga eléctrica que
-producen flujos continuos.</p></li>
-<li><p>Descubrió las relaciones de reciprocidad que llevan su nombre las
-cuales indican que distintos procesos de transporte (calor, materia,
-carga eléctrica, etc.) pueden influirse mutuamente de manera simétrica,
-implicando que para sistemas que están suficientemente cercanos al
-equilibrio, las relaciones entre flujos y fuerzas son lineales.</p></li>
-</ul></td>
-</tr>
-<tr class="even">
-<td colspan="2"><ul>
-<li><p>Demostró que las leyes macroscópicas de la Termodinámica
-irreversible pueden derivarse de principios microscópicos relacionados
-con la reversibilidad de las ecuaciones del movimiento y con las
-fluctuaciones estadísticas. Esto fortaleció el vínculo entre las leyes
-macroscópicas de la Termodinámica y la dinámica microscópica de las
-partículas.</p></li>
-<li><p>Obtuvo una solución exacta para el Modelo de Ising bidimensional
-sin campo magnético externo que le permitió comprender las transiciones
-de fase, explicar matemáticamente el comportamiento crítico de ciertos
-materiales y abrir nuevas líneas de investigación sobre fenómenos
-colectivos y sistemas complejos.</p></li>
-</ul></td>
-</tr>
-<tr class="odd">
-<td colspan="2">Fuente:
-https://upload.wikimedia.org/wikipedia/en/f/f9/Lars_Onsager2.jpg</td>
-</tr>
-</tbody>
-</table>
-
-
 <table style="width: 100%; max-width: 780px; border-collapse: collapse; border: 1.5px solid #000000; font-family: 'Times New Roman', Times, serif; color: #000000; background-color: #ffffff;">
   <tbody>
     <tr>
@@ -1023,68 +671,6 @@ https://upload.wikimedia.org/wikipedia/en/f/f9/Lars_Onsager2.jpg</td>
       </td>
     </tr>
   </tbody>
-</table>
-
-
-<table>
-<colgroup>
-<col style="width: 25%" />
-<col style="width: 74%" />
-</colgroup>
-<thead>
-<tr class="header">
-<th colspan="2">Ilya Romanovich Prigogine (1917-2003)</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td><img
-src="../media/ch7/image30.png"
-style="width:1.55014in;height:1.63348in" /></td>
-<td><ul>
-<li><p>Desarrolló un marco teórico para explicar cómo pueden surgir
-orden, organización y nuevas estructuras en sistemas alejados del
-equilibrio sometidos a flujos continuos de materia y energía. Demostró
-que los sistemas abiertos y alejados del equilibrio pueden evolucionar
-espontáneamente hacia formas más complejas de organización.</p></li>
-<li><p>Introdujo el concepto de estructura disipativa como sistema
-organizado que permanece lejos del equilibrio, intercambia continuamente
-energía y materia con su entorno, mantiene su organización gracias
-precisamente a esos intercambios y produce entropía mientras conserva un
-elevado grado de orden interno.</p></li>
-</ul></td>
-</tr>
-<tr class="even">
-<td colspan="2"><ul>
-<li><p>Demostró que los sistemas abiertos pueden desarrollar
-espontáneamente patrones organizados mediante procesos de
-autoorganización que se presentan cuando el sistema recibe continuamente
-energía desde el exterior y en consecuencia se amplifican pequeñas
-fluctuaciones, aparecen nuevos estados estables, pueden surgir patrones
-espaciales o temporales complejos y el sistema puede evolucionar hacia
-formas de organización inexistentes en el equilibrio.</p></li>
-<li><p>Aportó a la comprensión del significado físico del tiempo una
-perspectiva según la cual la irreversibilidad no es simplemente una
-consecuencia de nuestra ignorancia microscópica, sino que constituye una
-característica fundamental de muchos procesos naturales de manera que la
-"flecha del tiempo" desempeña un papel creativo en la evolución de
-sistemas complejos.</p></li>
-<li><p>Desarrolló una formulación rigurosa de la producción de entropía
-para sistemas abiertos y procesos irreversibles mostrando que los
-sistemas pueden exportar entropía hacia el entorno, que el orden interno
-puede mantenerse gracias al intercambio continuo con el exterior y que
-el aumento global de la entropía del universo sigue siendo compatible
-con la aparición local de estructuras altamente organizadas.</p></li>
-<li><p>Amplió las ideas de Onsager y trabajó en sistemas muy alejados
-del equilibrio, relaciones no lineales, inestabilidades, bifurcaciones y
-formación espontánea de nuevas estructuras.</p></li>
-</ul></td>
-</tr>
-<tr class="odd">
-<td colspan="2">Fuente:
-https://upload.wikimedia.org/wikipedia/commons/7/7b/Ilya_Prigogine_1977c.jpg</td>
-</tr>
-</tbody>
 </table>
 
 <img
