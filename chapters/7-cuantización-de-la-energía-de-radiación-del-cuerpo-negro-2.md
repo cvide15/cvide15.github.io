@@ -359,16 +359,6 @@ tradicional y el cuántico incipiente.
   </tbody>
 </table>
 
-
-| **Tabla 7.1. Diferencias de paradigmas en relación con la cuantización de la energía** |                               |                                         |
-|----------------------------------------------------------------------------------------|-------------------------------|-----------------------------------------|
-| Aspecto                                                                                | Paradigma clásico tradicional | Paradigma cuántico incipiente           |
-| Naturaleza de la energía                                                               | Continua                      | Discreta (cuantizada)                   |
-| Explicación de la radiación                                                            | Ondulatoria clásica           | Cuantos de energía (fotones)            |
-| Métodos                                                                                | Mecánica y Electromagnetismo  | Estadística y cuantización              |
-| Problemas fundamentales                                                                | Continuidad y determinismo    | Estructura atómica y procesos cuánticos |
-| Conceptos básicos                                                                      | Variables continuas           | Cuantos y niveles de energía            |
-
 La solución de Planck al problema de la radiación del cuerpo negro
 significó una primera etapa en el proceso de construcción del mundo
 cuántico; fue determinante en su desarrollo e interpretación. En lo que
@@ -432,14 +422,81 @@ correspondientes orbitales, así como explicar los enlaces químicos.
 La siguiente Tabla 7.2 resume las principales contribuciones de los
 cinco físicos antes considerados.
 
-| **Tabla 7.2. Contribuciones al desarrollo de la mecánica cuántica** |                                                 |                                                                     |
-|---------------------------------------------------------------------|-------------------------------------------------|---------------------------------------------------------------------|
-| Físico                                                              | Aportación principal                            | Cambio conceptual introducido                                       |
-| Planck                                                              | Cuantización de la energía                      | La energía se intercambia en cuantos cuyas energías son discretas.  |
-| Einstein                                                            | Fotones y efecto fotoeléctrico                  | La radiación posee naturaleza corpuscular.                          |
-| Bohr                                                                | Modelo atómico cuantizado                       | Existen niveles discretos de energía.                               |
-| Heisenberg                                                          | Mecánica matricial y principio de incertidumbre | Límites fundamentales al conocimiento y descripción probabilística. |
-| Schrödinger                                                         | Mecánica ondulatoria                            | Estados cuánticos descritos por funciones de onda.                  |
+<table style="width: 100%; border-collapse: collapse; border: 1px solid black;">
+  <tbody>
+    <tr>
+      <td colspan="3" style="border: 1px solid black; padding: 6px; text-align: center; vertical-align: middle; color: black;">
+        <strong>Tabla 7.2. Contribuciones al desarrollo de la mecánica cuántica</strong>[cite: 2]
+      </td>
+    </tr>
+    <tr>
+      <td style="width: 26%; border: 1px solid black; padding: 6px; text-align: center; vertical-align: middle;">
+        Físico
+      </td>
+      <td style="width: 38%; border: 1px solid black; padding: 6px; text-align: center; vertical-align: middle;">
+        Aportación principal
+      </td>
+      <td style="width: 36%; border: 1px solid black; padding: 6px; text-align: center; vertical-align: middle;">
+        Cambio conceptual introducido
+      </td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid black; padding: 6px; text-align: center; vertical-align: middle;">
+        Planck
+      </td>
+      <td style="border: 1px solid black; padding: 6px; text-align: left; vertical-align: middle;">
+        Cuantización de la energía
+      </td>
+      <td style="border: 1px solid black; padding: 6px; text-align: left; vertical-align: middle;">
+        La energía se intercambia en cuantos cuyas energías son discretas.[cite: 2]
+      </td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid black; padding: 6px; text-align: center; vertical-align: middle;">
+        Einstein
+      </td>
+      <td style="border: 1px solid black; padding: 6px; text-align: left; vertical-align: middle;">
+        Fotones y efecto fotoeléctrico
+      </td>
+      <td style="border: 1px solid black; padding: 6px; text-align: left; vertical-align: middle;">
+        La radiación posee naturaleza corpuscular.
+      </td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid black; padding: 6px; text-align: center; vertical-align: middle;">
+        Bohr
+      </td>
+      <td style="border: 1px solid black; padding: 6px; text-align: left; vertical-align: middle;">
+        Modelo atómico cuantizado
+      </td>
+      <td style="border: 1px solid black; padding: 6px; text-align: left; vertical-align: middle;">
+        Existen niveles discretos de energía.
+      </td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid black; padding: 6px; text-align: center; vertical-align: middle;">
+        Heisenberg
+      </td>
+      <td style="border: 1px solid black; padding: 6px; text-align: left; vertical-align: middle;">
+        Mecánica matricial y principio de incertidumbre
+      </td>
+      <td style="border: 1px solid black; padding: 6px; text-align: left; vertical-align: middle;">
+        Límites fundamentales al conocimiento y descripción probabilística.
+      </td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid black; padding: 6px; text-align: center; vertical-align: middle;">
+        Schrödinger
+      </td>
+      <td style="border: 1px solid black; padding: 6px; text-align: left; vertical-align: middle;">
+        Mecánica ondulatoria
+      </td>
+      <td style="border: 1px solid black; padding: 6px; text-align: left; vertical-align: middle;">
+        Estados cuánticos descritos por funciones de onda.
+      </td>
+    </tr>
+  </tbody>
+</table>
 
 <img
 src="../media/ch7/image49.png"
