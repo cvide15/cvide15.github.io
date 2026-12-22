@@ -20,32 +20,47 @@ científica, mismo que mostramos a continuación.
 src="../media/ch7/image52.png"
 style="width:6.1375in;height:3.425in" />
 
-El resultado de la división de temas y subtemas se en la siguiente lista:
+<p>El resultado de la división de temas y subtemas se en la siguiente lista:</p>
 
-1. Descripción de hechos relevantes
-   - Origen del concepto de cuanto de acción
-   - Ley de Kirchhoff
-
-2. Análisis de conceptos críticos
-   - Emisión y absorción de resonadores lineales
-
-3. Propuesta de relaciones significativas
-   - Cambio de energía de los resonadores
-   - Punto de vista de Boltzmann
-
-4. Solución a preguntas desafiantes
-   - Uso de resultados de la experiencia
-   - Discrepancias con los resultados experimentales
-   - En busca de una nueva fórmula de radiación
-   - Entropía y probabilidad
-
-5. Explicación de nuevos resultados
-   - Existencia del cuanto de energía
-
-6. Creación de posibilidades para una comprensión más profunda
-   - Aplicaciones en procesos térmicos y químicos
-   - Consecuencias en física atómica
-   - Importancia del cuanto de acción
+<ul style="list-style-type: none; padding-left: 30px;">
+  <li>1. Descripción de hechos relevantes
+    <ul style="list-style-type: none; padding-left: 30px;">
+      <li>Origen del concepto de cuanto de acción</li>
+      <li>Ley de Kirchhoff</li>
+    </ul>
+  </li>
+  <li>2. Análisis de conceptos críticos
+    <ul style="list-style-type: none; padding-left: 30px;">
+      <li>Emisión y absorción de resonadores lineales</li>
+    </ul>
+  </li>
+  <li>3. Propuesta de relaciones significativas
+    <ul style="list-style-type: none; padding-left: 30px;">
+      <li>Cambio de energía de los resonadores</li>
+      <li>Punto de vista de Boltzmann</li>
+    </ul>
+  </li>
+  <li>4. Solución a preguntas desafiantes
+    <ul style="list-style-type: none; padding-left: 30px;">
+      <li>Uso de resultados de la experiencia</li>
+      <li>Discrepancias con los resultados experimentales</li>
+      <li>En busca de una nueva fórmula de radiación</li>
+      <li>Entropía y probabilidad</li>
+    </ul>
+  </li>
+  <li>5. Explicación de nuevos resultados
+    <ul style="list-style-type: none; padding-left: 30px;">
+      <li>Existencia del cuanto de energía</li>
+    </ul>
+  </li>
+  <li>6. Creación de posibilidades para una comprensión más profunda
+    <ul style="list-style-type: none; padding-left: 30px;">
+      <li>Aplicaciones en procesos térmicos y químicos</li>
+      <li>Consecuencias en física atómica</li>
+      <li>Importancia del cuanto de acción</li>
+    </ul>
+  </li>
+</ul>
 
 Etapa 2: en lugar de reproducir el texto original, siguiendo la
 estructura del marco metodológico antes indicado e incluyendo la
