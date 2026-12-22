@@ -82,57 +82,84 @@ mensajes personales o colegiados.
 src="../media/ch6/image74.png"
 style="width:6.20069in;height:3.45833in" />
 
-<table>
-<colgroup>
-<col style="width: 17%" />
-<col style="width: 25%" />
-<col style="width: 22%" />
-<col style="width: 34%" />
-</colgroup>
-<thead>
-<tr class="header">
-<th colspan="4">Tabla 6.1. Características de las componentes de la
-cuarteta de la comunicación</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>Componente de la cuarteta</td>
-<td>¿Qué representa?</td>
-<td>Organización predominante</td>
-<td>Función principal</td>
-</tr>
-<tr class="even">
-<td><strong>Diagrama</strong></td>
-<td>Relaciones entre elementos.</td>
-<td><strong>Estructural</strong></td>
-<td>Mostrar cómo se relacionan las partes de un sistema con el fin de
-describir su composición y funcionamiento.</td>
-</tr>
-<tr class="odd">
-<td><strong>Diseño</strong></td>
-<td>Propuestas de posibilidades de construcción.</td>
-<td><strong>Proyectiva</strong></td>
-<td>Anticipar cómo convertir una idea o intención en una configuración
-organizada de acciones, objetos o procesos.</td>
-</tr>
-<tr class="even">
-<td><strong>Diálogo</strong></td>
-<td>Interacciones de intercambio entre participantes para ajustar
-posiciones.</td>
-<td><strong>Interpersonal</strong></td>
-<td>Construir significados para equilibrar contrastes, conflictos y
-contradicciones.</td>
-</tr>
-<tr class="odd">
-<td><strong>Discurso</strong></td>
-<td>Exposiciones organizadas de ideas, planes o proyectos.</td>
-<td><p><strong>Argumentativa/</strong></p>
-<p><strong>Narrativa</strong></p></td>
-<td>Explicar, convencer, interpretar o comunicar visiones, argumentos o
-puntos de vista.</td>
-</tr>
-</tbody>
+<table style="width: 100%; max-width: 780px; border-collapse: collapse; border: 1.5px solid #000000; font-family: 'Times New Roman', Times, serif; color: #000000; background-color: #ffffff; font-size: 15.5px; line-height: 1.35;">
+  <tbody>
+    <tr>
+      <td colspan="4" style="border: 1px solid #000000; padding: 6px 10px; text-align: center; font-size: 18px; font-weight: bold;">
+        Tabla 6.1. Características de las componentes de la cuarteta de la comunicación
+      </td>
+    </tr>
+    <tr>
+      <th style="border: 1px solid #000000; padding: 6px 10px; text-align: center; font-weight: normal; width: 16%;">
+        Componente de la cuarteta
+      </th>
+      <th style="border: 1px solid #000000; padding: 6px 10px; text-align: center; font-weight: normal; width: 25%;">
+        ¿Qué representa?
+      </th>
+      <th style="border: 1px solid #000000; padding: 6px 10px; text-align: center; font-weight: normal; width: 23%;">
+        Organización predominante
+      </th>
+      <th style="border: 1px solid #000000; padding: 6px 10px; text-align: center; font-weight: normal; width: 36%;">
+        Función principal
+      </th>
+    </tr>
+    <tr>
+      <td style="border: 1px solid #000000; padding: 8px 10px; text-align: center; vertical-align: middle;">
+        Diagrama
+      </td>
+      <td style="border: 1px solid #000000; padding: 8px 10px; text-align: left; vertical-align: middle;">
+        Relaciones entre elementos.
+      </td>
+      <td style="border: 1px solid #000000; padding: 8px 10px; text-align: center; vertical-align: middle;">
+        Estructural
+      </td>
+      <td style="border: 1px solid #000000; padding: 8px 10px; text-align: left; vertical-align: middle;">
+        Mostrar cómo se relacionan las partes de un sistema con el fin de describir su composición y funcionamiento.
+      </td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid #000000; padding: 8px 10px; text-align: center; vertical-align: middle;">
+        Diseño
+      </td>
+      <td style="border: 1px solid #000000; padding: 8px 10px; text-align: left; vertical-align: middle;">
+        Propuestas de posibilidades de construcción.
+      </td>
+      <td style="border: 1px solid #000000; padding: 8px 10px; text-align: center; vertical-align: middle;">
+        Proyectiva
+      </td>
+      <td style="border: 1px solid #000000; padding: 8px 10px; text-align: left; vertical-align: middle;">
+        Anticipar cómo convertir una idea o intención en una configuración organizada de acciones, objetos o procesos.
+      </td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid #000000; padding: 8px 10px; text-align: center; vertical-align: middle;">
+        Diálogo
+      </td>
+      <td style="border: 1px solid #000000; padding: 8px 10px; text-align: left; vertical-align: middle;">
+        Interacciones de intercambio entre participantes para ajustar posiciones.
+      </td>
+      <td style="border: 1px solid #000000; padding: 8px 10px; text-align: center; vertical-align: middle;">
+        Interpersonal
+      </td>
+      <td style="border: 1px solid #000000; padding: 8px 10px; text-align: left; vertical-align: middle;">
+        Construir significados para equilibrar contrastes, conflictos y contradicciones.
+      </td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid #000000; padding: 8px 10px; text-align: center; vertical-align: middle;">
+        Discurso
+      </td>
+      <td style="border: 1px solid #000000; padding: 8px 10px; text-align: left; vertical-align: middle;">
+        Exposiciones organizadas de ideas, planes o proyectos.
+      </td>
+      <td style="border: 1px solid #000000; padding: 8px 10px; text-align: center; vertical-align: middle;">
+        Argumentativa/ Narrativa
+      </td>
+      <td style="border: 1px solid #000000; padding: 8px 10px; text-align: left; vertical-align: middle;">
+        Explicar, convencer, interpretar o comunicar visiones, argumentos o puntos de vista.
+      </td>
+    </tr>
+  </tbody>
 </table>
 
 El desarrollo y elaboración de todos y cada uno de los componentes de la
