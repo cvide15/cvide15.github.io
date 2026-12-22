@@ -23,24 +23,24 @@ style="width:6.1375in;height:3.425in" />
 <p>El resultado de la división de temas y subtemas se en la siguiente lista:</p>
 
 <ul style="list-style-type: none; padding-left: 30px;">
-  <li>1. Descripción de hechos relevantes
+  1. Descripción de hechos relevantes
     <ul style="list-style-type: none; padding-left: 30px;">
       <li>Origen del concepto de cuanto de acción</li>
       <li>Ley de Kirchhoff</li>
     </ul>
   </li>
-  <li>2. Análisis de conceptos críticos
+  2. Análisis de conceptos críticos
     <ul style="list-style-type: none; padding-left: 30px;">
       <li>Emisión y absorción de resonadores lineales</li>
     </ul>
   </li>
-  <li>3. Propuesta de relaciones significativas
+  3. Propuesta de relaciones significativas
     <ul style="list-style-type: none; padding-left: 30px;">
       <li>Cambio de energía de los resonadores</li>
       <li>Punto de vista de Boltzmann</li>
     </ul>
   </li>
-  <li>4. Solución a preguntas desafiantes
+  4. Solución a preguntas desafiantes
     <ul style="list-style-type: none; padding-left: 30px;">
       <li>Uso de resultados de la experiencia</li>
       <li>Discrepancias con los resultados experimentales</li>
@@ -48,12 +48,12 @@ style="width:6.1375in;height:3.425in" />
       <li>Entropía y probabilidad</li>
     </ul>
   </li>
-  <li>5. Explicación de nuevos resultados
+  5. Explicación de nuevos resultados
     <ul style="list-style-type: none; padding-left: 30px;">
       <li>Existencia del cuanto de energía</li>
     </ul>
   </li>
-  <li>6. Creación de posibilidades para una comprensión más profunda
+  6. Creación de posibilidades para una comprensión más profunda
     <ul style="list-style-type: none; padding-left: 30px;">
       <li>Aplicaciones en procesos térmicos y químicos</li>
       <li>Consecuencias en física atómica</li>
