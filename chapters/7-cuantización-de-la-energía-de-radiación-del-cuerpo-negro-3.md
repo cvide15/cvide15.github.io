@@ -20,56 +20,32 @@ científica, mismo que mostramos a continuación.
 src="../media/ch7/image52.png"
 style="width:6.1375in;height:3.425in" />
 
-El resultado de la división de temas y subtemas se en la siguiente
-lista:
+El resultado de la división de temas y subtemas se en la siguiente lista:
 
-# Descripción de hechos relevantes
+1. Descripción de hechos relevantes
+   - Origen del concepto de cuanto de acción
+   - Ley de Kirchhoff
 
-> Origen del concepto de cuanto de acción
+2. Análisis de conceptos críticos
+   - Emisión y absorción de resonadores lineales
 
-## Ley de Kirchhoff
+3. Propuesta de relaciones significativas
+   - Cambio de energía de los resonadores
+   - Punto de vista de Boltzmann
 
-# 
+4. Solución a preguntas desafiantes
+   - Uso de resultados de la experiencia
+   - Discrepancias con los resultados experimentales
+   - En busca de una nueva fórmula de radiación
+   - Entropía y probabilidad
 
-# Análisis de conceptos críticos
+5. Explicación de nuevos resultados
+   - Existencia del cuanto de energía
 
-> Emisión y absorción de resonadores lineales
-
-# 
-
-# Propuesta de relaciones significativas
-
-# Cambio de energía de los resonadores
-
-## Punto de vista de Boltzmann
-
-# 
-
-# Solución a preguntas desafiantes 
-
-##  Uso de resultados de la experiencia 
-
-##  Discrepancias con los resultados experimentales
-
-## En busca de una nueva fórmula de radiación
-
-## Entropía y probabilidad
-
-# 
-
-# Explicación de nuevos resultados
-
-> Existencia del cuanto de energía
-
-# 
-
-# Creación de posibilidades para una comprensión más profunda
-
-> Aplicaciones en procesos térmicos y químicos
-
-## Consecuencias en física atómica
-
-> Importancia del cuanto de acción
+6. Creación de posibilidades para una comprensión más profunda
+   - Aplicaciones en procesos térmicos y químicos
+   - Consecuencias en física atómica
+   - Importancia del cuanto de acción
 
 Etapa 2: en lugar de reproducir el texto original, siguiendo la
 estructura del marco metodológico antes indicado e incluyendo la
