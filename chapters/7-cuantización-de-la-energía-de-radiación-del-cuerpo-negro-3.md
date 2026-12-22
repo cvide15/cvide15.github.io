@@ -106,11 +106,9 @@ correspondientes a presentaciones elaboradas por el programa NotebookLM.
 src="../media/ch7/image53.png"
 style="width:6.1375in;height:3.42431in" />
 
-# **Análisis de conceptos críticos**
+**2. Análisis de conceptos críticos**
 
-## 
-
-## <u>Emisión y absorción de resonadores lineales</u>
+**<u>Emisión y absorción de resonadores lineales</u>**
 
 - Problema: obtener la radiación del cuerpo negro dentro de la cavidad y
   entender los intentos de solución para calcular los cambios de energía
@@ -124,11 +122,9 @@ style="width:6.1375in;height:3.42431in" />
 src="../media/ch7/image55.png"
 style="width:6.1375in;height:3.42431in" />
 
-# **Propuesta de relaciones significativas**
+**3. Propuesta de relaciones significativas** 
 
-#  
-
-## <u>Cambio de energía de los resonadores</u>
+**<u>Cambio de energía de los resonadores</u>**
 
 - Establecer la conexión entre la energía de un resonador y la radiación
   energética de la región espectral correspondiente en el campo
@@ -143,9 +139,7 @@ style="width:6.1375in;height:3.42431in" />
 src="../media/ch7/image57.png"
 style="width:6.1375in;height:3.42431in" />
 
-## 
-
-## <u>Punto de vista de Boltzmann</u>
+**<u>Punto de vista de Boltzmann</u>**
 
 - Ante la necesidad de abandonar las leyes de la física clásica, aplicar
   los criterios de simetría en los procesos de emisión y de absorción de
@@ -159,11 +153,9 @@ style="width:6.1375in;height:3.42431in" />
 src="../media/ch7/image59.png"
 style="width:6.1375in;height:3.42431in" />
 
-# **Solución a preguntas desafiantes** 
+**4. Solución a preguntas desafiantes** 
 
-## 
-
-## <u>Uso de resultados de la experiencia</u> 
+**<u>Uso de resultados de la experiencia</u>**
 
 - Explorar otros caminos para encontrar la solución: apoyarse en la
   conexión entre entropía y probabilidad y confiar en resultados
@@ -178,13 +170,11 @@ style="width:6.1375in;height:3.42431in" />
 src="../media/ch7/image61.png"
 style="width:6.1375in;height:3.42431in" />
 
-## 
-
 <img
 src="../media/ch7/image62.png"
 style="width:6.1375in;height:3.42431in" />
 
-## <u>Discrepancias con los resultados experimentales</u>
+**<u>Discrepancias con los resultados experimentales</u>**
 
 - Se ha supuesto inicialmente que la ley que establece la cantidad
   R indica que es proporcional a la energía; sin embargo, los resultados
@@ -195,7 +185,7 @@ style="width:6.1375in;height:3.42431in" />
 src="../media/ch7/image63.png"
 style="width:6.1375in;height:3.42431in" />
 
-## <u>En busca de una nueva fórmula de radiación</u>
+**<u>En busca de una nueva fórmula de radiación</u>**
 
 - Se busca una solución aplicando una fórmula de interpolación entre los
   extremos de bajas energías y altas energías.
@@ -204,7 +194,7 @@ style="width:6.1375in;height:3.42431in" />
 src="../media/ch7/image64.png"
 style="width:6.1375in;height:3.42431in" />
 
-## <u>Entropía y probabilidad</u>
+**<u>Entropía y probabilidad</u>**
 
 - En la fórmula de la radiación de Planck *R = a E + bE<sup>2</sup>* las
   constantes son *a = h/k<sub>B</sub>, b = h* y $E$ es la energía media
@@ -226,12 +216,12 @@ style="width:6.1375in;height:3.42431in" />
 src="../media/ch7/image67.png"
 style="width:6.1375in;height:3.42431in" />
 
-# **Explicación de nuevos resultados**
+**5. Explicación de nuevos resultados**
 
-<u>Existencia del cuanto de energía</u>
+**<u>Existencia del cuanto de energía</u>**
 
-## Si el cuanto de radiación es una cantidad ficticia, entonces la deducción de la ley de radiación es improcedente, aunque explique ciertos resultados experimentales. Ya otros resultados experimentales servirán para confirmar la existencia del cuanto de radiación, confirmando que la cuantización es una propiedad de la naturaleza. Ttomarla en consideración es una verdadera revolución científica.
-
+- Si el cuanto de radiación es una cantidad ficticia, entonces la deducción de la ley de radiación es improcedente, aunque explique ciertos resultados experimentales. Ya otros resultados experimentales servirán para confirmar la existencia del cuanto de radiación, confirmando que la cuantización es una propiedad de la naturaleza. Tomarla en consideración es una verdadera revolución científica.
+  
 <img
 src="../media/ch7/image68.png"
 style="width:6.1375in;height:3.42431in" />
@@ -240,17 +230,13 @@ style="width:6.1375in;height:3.42431in" />
 src="../media/ch7/image69.png"
 style="width:6.1375in;height:3.42431in" />
 
-# 
-
-# **6. Creación de posibilidades para una comprensión más profunda**
-
-## 
+**6. Creación de posibilidades para una comprensión más profunda**
 
 <img
 src="../media/ch7/image70.png"
 style="width:6.1375in;height:3.42431in" />
 
-## <u>Aplicaciones en procesos térmicos y químicos</u>
+**<u>Aplicaciones en procesos térmicos y químicos</u>**
 
 - Numerosas aplicaciones en termodinámica, estado sólido y química
   demostraron la fecundidad del concepto de cuantización de la energía
@@ -273,7 +259,7 @@ style="width:6.1375in;height:3.42431in" />
 src="../media/ch7/image74.png"
 style="width:6.1375in;height:3.42431in" />
 
-## <u>Consecuencias en física atómica</u>
+**<u>Consecuencias en física atómica</u>**
 
 - La hipótesis cuántica ha mostrado su validez e importancia en los
   dominios de la espectroscopía atómica y en las numerosas
