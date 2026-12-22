@@ -85,7 +85,8 @@ src="../media/ch7/image9.png"
 style="width:6.1375in;height:3.425in" />
 
 En condiciones de bajas presiones y altas temperaturas se satisface la
-ecuación de estado del gas ideal: $PV = nRT$.
+ecuación de estado del gas ideal: 
+$PV = nRT$.
 
 <img
 src="../media/ch7/image10.png"
