@@ -74,9 +74,9 @@ correspondientes a presentaciones elaboradas por el programa NotebookLM.
 \[Max Planck – Conferencia Nobel. NobelPrize.org.
 \<<https://www.nobelprize.org/prizes/physics/1918/planck/lecture/>\>\]
 
-# **Descripción de hechos relevantes**
+**1. Descripción de hechos relevantes**
 
-## <u>Origen del concepto de cuanto de acción</u>
+**<u>Origen del concepto de cuanto de acción</u>**
 
 - Se trata de cumplir con la tarea de contar la historia del origen de
   la teoría cuántica y describir su estado actual y su importancia para
@@ -90,11 +90,9 @@ correspondientes a presentaciones elaboradas por el programa NotebookLM.
 
 - El trabajo intelectual de un investigador parecería vano e ilustre a
   no ser por los viajes cruzados que acercan a la verdad. Una hipótesis
-  es explicativa cuando trata de la búsqueda de un objetivo específico.
+  es explicativa cuando trata de la búsqueda de un objetivo específico. 
 
-## 
-
-## <u>Ley de Kirchhoff</u>
+**<u>Ley de Kirchhoff</u>**
 
 - La conexión entre energía y temperatura es el principal problema en
   termodinámica.
